@@ -1,1 +1,0 @@
-I'm not sure why I would use the wiki instead of just adding and editing markdown files in the repo itself.
