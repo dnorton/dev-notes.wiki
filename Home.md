@@ -1,7 +1,12 @@
-Welcome to the dev-notes wiki!
+Welcome to my **dev-notes** wiki! :wave:
 
-_to do: figure out a good use for dev-notes wiki_
+This wiki contains resources and links for the different tools, languages, and reference materials that I use day to day as a software engineer.  Here are the high level sections.
 
-:smile:
+- [Programming Languages](Programming Languages)  
+- [Reference Materials](Reference Materials)
+- [Continual Learning](Learning)
+- [Tools and Processes](Tools and Processes)
 
-- [Programming Languages](Programming Languages)
+#### Useful (or useless) info
+
+- <http://www.emoji-cheat-sheet.com/>
