@@ -1,9 +1,13 @@
 Reference to specific programming languages that I have used at some point professionally or personally.
 
-* Java
-* Python
-* Groovy
-* [Go](https://github.com/golang/go/wiki)
-* Haskell
-* Ruby
-* Scala
+## Current
+
+* [Java](Java)
+* [Python](Python)
+* [Groovy](Groovy)
+* [Ruby](Ruby)
+
+## Learning
+* [Go](Go)
+* [Haskell](Haskell)
+* [Scala](Scala)
