@@ -3,7 +3,7 @@ Reference to specific programming languages that I have used at some point profe
 * Java
 * Python
 * Groovy
-* Go
+* [Go](https://github.com/golang/go/wiki)
 * Haskell
 * Ruby
 * Scala
