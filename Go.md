@@ -1,0 +1,10 @@
+# Go
+
+homepage: <http://golang.org/>
+wiki: <https://github.com/golang/go/wiki>
+
+Google Docs page: <https://docs.google.com/document/d/1gFLn_R9iAnFIEflGglLPT5xtYO6uIoxPgPsi44lOuw0/edit#heading=h.br141ou69xso>
+
+### Books
+
+- [Go in Action](https://drive.google.com/file/d/0B1esl71mo8A9QXZhcXlyTEs3M0k/edit?usp=sharing)
