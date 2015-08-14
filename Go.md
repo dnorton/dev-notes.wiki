@@ -1,4 +1,4 @@
-# Go
+# Info
 
 - homepage: <http://golang.org/>
 - wiki: <https://github.com/golang/go/wiki>
