@@ -1,3 +1,4 @@
-## Getting Started
+## Info
 
-- [reddit: /r/scala](https://www.reddit.com/r/scala/)
+- homepage: <http://www.scala-lang.org/>
+- reddit: [/r/scala](https://www.reddit.com/r/scala/)
