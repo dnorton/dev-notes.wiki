@@ -1,4 +1,4 @@
-Welcome to my **dev-notes** wiki! :wave:
+Welcome to my **[dev-notes](https://github.com/dnorton/dev-notes)** wiki! :wave:
 
 This wiki contains resources and links for the different tools, languages, and reference materials that I use day to day as a software engineer.  Here are the high level sections.
 
@@ -7,9 +7,10 @@ This wiki contains resources and links for the different tools, languages, and r
 - [Continual Learning](Learning)
 - [Tools and Processes](Tools and Processes)
 
+
 #### Notes
 
-[My Google Drive dev folder](https://drive.google.com/?authuser=0#folders/0B1esl71mo8A9VV9MUzdlb0dvZU0) :notebook: 
+[My Google Drive dev folder](https://drive.google.com/?authuser=0#folders/0B1esl71mo8A9VV9MUzdlb0dvZU0) :notebook:
 
 #### Useful (or useless) info
 
