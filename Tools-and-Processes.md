@@ -4,3 +4,5 @@
 
 - homepage: [Jetbrains IDEA](https://www.jetbrains.com/idea/)
 - notes: <https://github.com/dnorton/dev-notes/blob/master/intellij.md>
+
+## Agile Development
