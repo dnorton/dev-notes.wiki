@@ -15,3 +15,4 @@ This wiki contains resources and links for the different tools, languages, and r
 #### Useful (or useless) info
 
 - <http://www.emoji-cheat-sheet.com/>
+- <https://github.com/sindresorhus/awesome> :sparkles: 
