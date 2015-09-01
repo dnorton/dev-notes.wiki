@@ -3,6 +3,8 @@
 - homepage: <http://golang.org/>
 - wiki: <https://github.com/golang/go/wiki>
 
+- Code organization <http://golang.org/doc/code.html>
+
 ### Notes
 
 - My notes page: [Go Notes](https://docs.google.com/document/d/1gFLn_R9iAnFIEflGglLPT5xtYO6uIoxPgPsi44lOuw0/edit#heading=h.br141ou69xso)
