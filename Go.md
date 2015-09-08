@@ -12,5 +12,6 @@
 
 - [Go in Action](https://drive.google.com/file/d/0B1esl71mo8A9QXZhcXlyTEs3M0k/edit?usp=sharing)
 - [The Little Go Book](http://openmymind.net/The-Little-Go-Book/) :free:
+
 -----
 - [GoBooks -> list of Go Programming books](https://github.com/dariubs/GoBooks)
