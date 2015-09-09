@@ -2,6 +2,7 @@
 
 - homepage: <http://golang.org/>
 - wiki: <https://github.com/golang/go/wiki>
+- reddit: [/r/golang](https://www.reddit.com/r/golang)
 - Code organization: <http://golang.org/doc/code.html>
 
 ### Notes
