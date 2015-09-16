@@ -2,6 +2,10 @@
 
 - [Google: Guide for Technical Development](https://www.google.com/about/careers/students/guide-to-technical-development.html)
 
+### Software Craftsmanship
+
++ https://medium.com/@mp911de/the-full-stack-developer-b8ed38ecb051
+
 ### Online Course
 
 - [awesome-courses](https://github.com/prakhar1989/awesome-courses/blob/master/README.md) :clap: 
