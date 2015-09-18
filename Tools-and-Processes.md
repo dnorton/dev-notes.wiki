@@ -6,3 +6,9 @@
 - notes: <https://github.com/dnorton/dev-notes/blob/master/intellij.md>
 
 ## Agile Development
+
+## Architecture
+
+### Cloud architecture
+
+- https://netflix.github.io/
