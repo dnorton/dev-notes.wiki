@@ -6,6 +6,7 @@
 ### Elm
 
 - home: <http://elm-lang.org/>
+- architecture: <https://github.com/evancz/elm-architecture-tutorial/>
 
 ## Resources
 
