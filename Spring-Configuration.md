@@ -1,12 +1,12 @@
-# Use Spring for database access in a command line Java application
+## Use Spring for database access in a command line Java application
 
-* Problem: I need to be able to override database settings in a properties file
+_Problem: I need to be able to override database settings in a properties file_
 
-* Solution:
+### Solution:
 
-Attempt 1
+* Attempt 1
 
-- use Spring and the Spring DriverManagerDataSource
+    + use Spring and the Spring DriverManagerDataSource
 
 ### References
 
