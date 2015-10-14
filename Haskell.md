@@ -9,5 +9,5 @@
 - architecture: <https://github.com/evancz/elm-architecture-tutorial/>
 
 ## Resources
-
 - [awesome-haskell](https://github.com/krispo/awesome-haskell)
+- [Learn You a Haskell for Great Good!](http://learnyouahaskell.com/chapters)
