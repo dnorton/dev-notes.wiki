@@ -7,9 +7,8 @@
 
 ## Agile Development
 
-## Architecture
 
-### Cloud architecture
+## Cloud architecture
 
-- https://netflix.github.io/
 - [AWS](https://github.com/dnorton/dev-notes/wiki/AWS)
+- https://netflix.github.io/
