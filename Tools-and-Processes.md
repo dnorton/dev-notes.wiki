@@ -12,3 +12,4 @@
 ### Cloud architecture
 
 - https://netflix.github.io/
+- [wiki/AWS](/wiki/AWS)
