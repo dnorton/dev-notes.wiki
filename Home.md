@@ -6,6 +6,7 @@ This wiki contains resources and links for the different tools, languages, and r
 - [Reference Materials](Reference Materials)
 - [Continual Learning](Learning)
 - [Tools and Processes](Tools and Processes)
+- [Computer Science](Computer Science)
 
 ### Related Topics
 
