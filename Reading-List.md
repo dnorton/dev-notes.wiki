@@ -1,0 +1,1 @@
+- [ ] https://dzone.com/articles/what-is-devops-anyway
