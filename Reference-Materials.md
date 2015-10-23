@@ -1,3 +1,7 @@
+## Reading List
+
+- [[Reading List]]
+
 ## Websites
 
 - [/r/programming](http://www.reddit.com/r/programming)
