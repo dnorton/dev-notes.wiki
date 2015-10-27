@@ -1,3 +1,5 @@
+## Week of Oct 26 - Oct 30, 2015 
 - [x] https://dzone.com/articles/what-is-devops-anyway
 - [ ] [JAWS Video at re:Invent](https://www.youtube.com/watch?v=D_U6luQ6I90&feature=youtu.be)
 - [ ] https://aws.amazon.com/blogs/aws/aws-week-in-review-october-19-2015/
+- [ ] https://99designs.com/tech-blog/blog/2015/10/26/aws-vault/
