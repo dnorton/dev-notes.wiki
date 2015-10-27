@@ -1,1 +1,2 @@
-- [ ] https://dzone.com/articles/what-is-devops-anyway
+- [x] https://dzone.com/articles/what-is-devops-anyway
+- [ ] [JAWS Video at re:Invent](https://www.youtube.com/watch?v=D_U6luQ6I90&feature=youtu.be)
