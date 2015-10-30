@@ -4,3 +4,4 @@
 - [x] https://aws.amazon.com/blogs/aws/aws-week-in-review-october-19-2015/
 - [x] https://99designs.com/tech-blog/blog/2015/10/26/aws-vault/
 - [ ] https://blog.barricade.io/running-a-modern-infrastructure-stack/
+- [ ] http://zeroturnaround.com/rebellabs/a-month-of-jvm-languages-groovy-ceylon-kotlin-and-scala/
