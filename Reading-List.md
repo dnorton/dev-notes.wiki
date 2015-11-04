@@ -1,3 +1,6 @@
+## Week of Nov 2 - Nov 6, 2015
+- [ ] https://www.reddit.com/r/java/comments/3requx/javaone_2015_sessions/
+
 ## Week of Oct 26 - Oct 30, 2015 
 - [x] https://dzone.com/articles/what-is-devops-anyway
 - [ ] [JAWS Video at re:Invent](https://www.youtube.com/watch?v=D_U6luQ6I90&feature=youtu.be)
