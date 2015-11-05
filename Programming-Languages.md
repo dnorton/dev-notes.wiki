@@ -10,4 +10,7 @@ Reference to specific programming languages that I have used at some point profe
 ## Learning
 * [Go](Go)
 * [Haskell](Haskell)
+* [Kotlin](Kotlin)
+
+## Someday
 * [Scala](Scala)
