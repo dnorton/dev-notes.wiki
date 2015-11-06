@@ -2,7 +2,9 @@
 
 - wiki: <https://wiki.haskell.org/Haskell>
 - reddit: [/r/haskell](https://www.reddit.com/r/haskell)
-- build tool: https://github.com/commercialhaskell/stack (install using `brew install haskell-stack`)
+- package tool: https://github.com/commercialhaskell/stack 
+
+(install using `brew install haskell-stack`)
 
 ### Elm
 
