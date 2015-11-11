@@ -1,8 +1,9 @@
 ## Week of Nov 9 - Nov 13, 2015
 - [ ] http://tensorflow.org/ (Google's OSS for Machine Learning)
+- [ ] http://blog.paralleluniverse.co/2015/06/04/quasar-kotlin/
 
 ## Week of Nov 2 - Nov 6, 2015
-- [ ] https://www.reddit.com/r/java/comments/3requx/javaone_2015_sessions/
+- [x] [Java One YouTube Session List](https://www.reddit.com/r/java/comments/3requx/javaone_2015_sessions/)
 
 ## Week of Oct 26 - Oct 30, 2015 
 - [x] https://dzone.com/articles/what-is-devops-anyway
