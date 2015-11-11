@@ -1,3 +1,6 @@
+## Week of Nov 9 - Nov 13, 2015
+- [ ] http://tensorflow.org/ (Google's OSS for Machine Learning)
+
 ## Week of Nov 2 - Nov 6, 2015
 - [ ] https://www.reddit.com/r/java/comments/3requx/javaone_2015_sessions/
 
