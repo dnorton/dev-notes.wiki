@@ -1,5 +1,6 @@
 ## Week of Nov 30 - Dec 4, 2015
 - [ ] http://adventofcode.com/
+- [ ] https://blog.gopheracademy.com/advent-2015/introduction/
 
 ## Week of Nov 9 - Nov 13, 2015
 - [x] http://tensorflow.org/ (Google's OSS for Machine Learning)
