@@ -1,3 +1,5 @@
+## Week of Nov 30 - Dec 4, 2015
+- [ ] http://adventofcode.com/
 ## Week of Nov 9 - Nov 13, 2015
 - [ ] http://tensorflow.org/ (Google's OSS for Machine Learning)
 - [ ] http://blog.paralleluniverse.co/2015/06/04/quasar-kotlin/
