@@ -1,3 +1,6 @@
+## Week of Dec 7 - Dec 11, 2015
+- [ ] http://12factor.net/
+
 ## Week of Nov 30 - Dec 4, 2015
 - [ ] http://adventofcode.com/
 - [ ] https://blog.gopheracademy.com/advent-2015/introduction/
@@ -5,7 +8,7 @@
 ## Week of Nov 9 - Nov 13, 2015
 - [x] http://tensorflow.org/ (Google's OSS for Machine Learning)
 - [ ] http://blog.paralleluniverse.co/2015/06/04/quasar-kotlin/
-- [ ] [Devoxx 2015 Videos](https://www.youtube.com/channel/UCCBVCTuk6uJrN3iFV_3vurg)
+- [x] [Devoxx 2015 Videos](https://www.youtube.com/channel/UCCBVCTuk6uJrN3iFV_3vurg)
 
 ## Week of Nov 2 - Nov 6, 2015
 - [x] [Java One YouTube Session List](https://www.reddit.com/r/java/comments/3requx/javaone_2015_sessions/)
