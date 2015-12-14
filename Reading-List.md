@@ -1,5 +1,7 @@
+## Week of Dec 14 - Dec 18, 2015
+
 ## Week of Dec 7 - Dec 11, 2015
-- [ ] http://12factor.net/
+- [x] http://12factor.net/
 - [ ] http://www.slideshare.net/AmazonWebServices/devops-at-amazon-a-look-at-our-tools-and-processes
 
 ## Week of Nov 30 - Dec 4, 2015
@@ -19,5 +21,5 @@
 - [ ] [JAWS Video at re:Invent](https://www.youtube.com/watch?v=D_U6luQ6I90&feature=youtu.be)
 - [x] https://aws.amazon.com/blogs/aws/aws-week-in-review-october-19-2015/
 - [x] https://99designs.com/tech-blog/blog/2015/10/26/aws-vault/
-- [ ] https://blog.barricade.io/running-a-modern-infrastructure-stack/
+- [x] https://blog.barricade.io/running-a-modern-infrastructure-stack/
 - [x] http://zeroturnaround.com/rebellabs/a-month-of-jvm-languages-groovy-ceylon-kotlin-and-scala/
