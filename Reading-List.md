@@ -1,4 +1,5 @@
 ## Week of Dec 14 - Dec 18, 2015
+- [ ] https://sethrobertson.github.io/GitBestPractices/
 
 ## Week of Dec 7 - Dec 11, 2015
 - [x] http://12factor.net/
