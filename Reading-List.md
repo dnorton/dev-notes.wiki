@@ -1,3 +1,6 @@
+## Week of Dec 21 - Dec 25,2015
+- [ ] http://www.programcreek.com/2012/11/top-100-java-developers-blogs/
+
 ## Week of Dec 14 - Dec 18, 2015
 - [ ] https://sethrobertson.github.io/GitBestPractices/
 
