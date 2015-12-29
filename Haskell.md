@@ -8,6 +8,8 @@
 
 ### Elm
 
+"the best of functional programming in your browser"
+
 - home: <http://elm-lang.org/>
 - architecture: <https://github.com/evancz/elm-architecture-tutorial/>
 
