@@ -11,6 +11,9 @@
 - home: <http://elm-lang.org/>
 - architecture: <https://github.com/evancz/elm-architecture-tutorial/>
 
+### Reading List
+- [ ] http://www.stephendiehl.com/posts/haskell_2016.html
+
 ## Resources
 - [awesome-haskell](https://github.com/krispo/awesome-haskell)
 - [Learn You a Haskell for Great Good!](http://learnyouahaskell.com/chapters)
