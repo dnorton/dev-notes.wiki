@@ -3,10 +3,11 @@
 ### IntelliJ
 
 - homepage: [Jetbrains IDEA](https://www.jetbrains.com/idea/)
-- notes: <https://github.com/dnorton/dev-notes/blob/master/intellij.md>
+- notes: <https://github.com/dnorton/dev-notes/blob/master/editors/intellij.md>
 
 ## Agile Development
 
+- [Agile 101](https://www.versionone.com/agile-101/)
 
 ## Cloud architecture
 
