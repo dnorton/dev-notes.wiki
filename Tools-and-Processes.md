@@ -12,3 +12,7 @@
 
 - [AWS](https://github.com/dnorton/dev-notes/wiki/AWS)
 - https://netflix.github.io/
+
+## REST
+
+- [rest.li](http://rest.li/) -- Rest.li is an open source REST framework for building robust...
