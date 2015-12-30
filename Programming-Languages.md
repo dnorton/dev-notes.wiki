@@ -7,7 +7,6 @@ Reference to specific programming languages that I have used at some point profe
 * [Java](Java)
 * [Python](Python)
 * [Groovy](Groovy)
-* [Ruby](Ruby)
 
 ## Learning
 * [Go](Go)
