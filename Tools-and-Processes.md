@@ -7,7 +7,7 @@
 
 ## Agile Development
 
-- [Agile 101](https://www.versionone.com/agile-101/)
+- [Agile 101](http://www.agilemanifesto.org/)
 
 ## Cloud architecture
 
