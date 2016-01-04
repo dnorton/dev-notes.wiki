@@ -14,3 +14,4 @@
 ### My Favorite Classes
 
 - [Stanford: Applied Cryptography (pdf)](https://crypto.stanford.edu/~dabo/cryptobook/draft_0_2.pdf)
+- [Brown: Programming Languages](http://cs.brown.edu/courses/cs173/2012/book/)
