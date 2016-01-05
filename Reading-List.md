@@ -1,8 +1,11 @@
-## Week of Dec 21 - Dec 25,2015
+## Week of Jan 4 - Jan 8, 2016
+- [ ] https://medium.com/@adammckerlie/beyond-coding-from-developer-to-manager-1a709a2f794#.fivsn3gqd
+
+## Week of Dec 21 - Dec 25, 2015
 - [ ] http://www.programcreek.com/2012/11/top-100-java-developers-blogs/
 
 ## Week of Dec 14 - Dec 18, 2015
-- [ ] https://sethrobertson.github.io/GitBestPractices/
+- [x] https://sethrobertson.github.io/GitBestPractices/
 
 ## Week of Dec 7 - Dec 11, 2015
 - [x] http://12factor.net/
