@@ -1,4 +1,5 @@
 ## Week of Jan 4 - Jan 8, 2016
+- [ ] https://hynek.me/articles/storing-passwords/
 - [ ] http://www.java-allandsundry.com/2015/12/spring-cloud-rest-client-with-netflix_24.html
 - [ ] https://medium.com/@adammckerlie/beyond-coding-from-developer-to-manager-1a709a2f794#.fivsn3gqd
 
