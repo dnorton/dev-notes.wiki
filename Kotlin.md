@@ -1,6 +1,7 @@
 ## Info
 
 - homepage: https://kotlinlang.org/
+- source code: https://github.com/JetBrains/kotlin
 - [/r/kotlin](https://www.reddit.com/r/kotlin)
 - [awesome-kotlin](https://github.com/JavaBy/awesome-kotlin)
 
