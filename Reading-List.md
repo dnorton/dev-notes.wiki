@@ -1,4 +1,5 @@
 ## Week of Jan 11 - Jan 15, 2016
+- [ ] http://futurice.com/blog/elm-in-the-real-world
 - [ ] https://github.com/centic9/jgit-cookbook
 
 ## Week of Jan 4 - Jan 8, 2016
