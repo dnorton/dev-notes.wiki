@@ -11,7 +11,8 @@
 
 ### Reading List
 
-- https://kotlinlang.org/docs/reference/java-interop.html
+- [ ] https://kotlinlang.org/docs/reference/java-interop.html
+- [ ] http://blog.jetbrains.com/kotlin/2016/01/kotlin-digest-2015/
 
 ## Notes
 
