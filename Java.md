@@ -8,7 +8,7 @@
 
 ## Libraries
 
-- [Hibernate]
+- [[Hibernate]]
 
 ## Notes
 
