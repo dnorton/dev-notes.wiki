@@ -1,4 +1,7 @@
-## Week of Jan 19 - Jan 22, 2016
+## Week of Jan 25 - Jan 29, 2016
+- [ ] [Robert C. Martin - Clean Architecture (vimeo)](https://vimeo.com/43612849)
+
+## Week of Jan 19 - Jan 23, 2016
 - [ ] http://beust.com/weblog/2016/01/14/a-close-look-at-kotlins-let/
 
 ## Week of Jan 11 - Jan 15, 2016
