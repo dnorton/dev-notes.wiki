@@ -5,8 +5,8 @@
 - [ ] http://beust.com/weblog/2016/01/14/a-close-look-at-kotlins-let/
 
 ## Week of Jan 11 - Jan 15, 2016
-- [ ] http://futurice.com/blog/elm-in-the-real-world
-- [ ] https://github.com/centic9/jgit-cookbook
+- [x] http://futurice.com/blog/elm-in-the-real-world
+- [x] https://github.com/centic9/jgit-cookbook
 
 ## Week of Jan 4 - Jan 8, 2016
 - [ ] https://hynek.me/articles/storing-passwords/
@@ -14,7 +14,7 @@
 - [ ] https://medium.com/@adammckerlie/beyond-coding-from-developer-to-manager-1a709a2f794#.fivsn3gqd
 
 ## Week of Dec 21 - Dec 25, 2015
-- [ ] http://www.programcreek.com/2012/11/top-100-java-developers-blogs/
+- [x] http://www.programcreek.com/2012/11/top-100-java-developers-blogs/
 
 ## Week of Dec 14 - Dec 18, 2015
 - [x] https://sethrobertson.github.io/GitBestPractices/
