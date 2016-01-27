@@ -7,6 +7,7 @@ This wiki contains resources and links for the different tools, languages, and r
 - [Continual Learning](Learning)
 - [Tools and Processes](Tools and Processes)
 - [Computer Science](Computer Science)
+- [Web Development](Web Development)
 
 ### My Reading List
 
