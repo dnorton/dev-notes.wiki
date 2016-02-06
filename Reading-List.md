@@ -1,5 +1,6 @@
 ## Week of Feb 1 - Feb 5, 2016
 - [ ] https://github.com/jayway/awaitility (async unit tests)
+- [ ] http://neo4j.com/developer/get-started/
 
 ## Week of Jan 25 - Jan 29, 2016
 - [ ] [Robert C. Martin - Clean Architecture (vimeo)](https://vimeo.com/43612849)
