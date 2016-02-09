@@ -20,7 +20,7 @@ This wiki contains resources and links for the different tools, languages, and r
 
 #### Notes
 
-[My Google Drive dev folder](https://drive.google.com/?authuser=0#folders/0B1esl71mo8A9VV9MUzdlb0dvZU0) :notebook:
+- [My Google Drive dev folder](https://drive.google.com/?authuser=0#folders/0B1esl71mo8A9VV9MUzdlb0dvZU0) :notebook:
 
 #### Useful (or useless) info
 
