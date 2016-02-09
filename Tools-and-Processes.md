@@ -2,9 +2,6 @@
 
 - [[IntelliJ]]
 
-- homepage: [Jetbrains IDEA](https://www.jetbrains.com/idea/)
-- notes: <https://github.com/dnorton/dev-notes/blob/master/editors/intellij.md>
-
 ## Agile Development
 
 - [Agile 101](http://www.agilemanifesto.org/)
