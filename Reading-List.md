@@ -1,3 +1,6 @@
+## Week of Feb 8 - Feb 12, 2016
+- [ ] http://ferd.ca/the-zen-of-erlang.html
+
 ## Week of Feb 1 - Feb 5, 2016
 - [ ] https://github.com/jayway/awaitility (async unit tests)
 - [ ] http://neo4j.com/developer/get-started/
