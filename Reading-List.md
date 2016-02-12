@@ -1,6 +1,7 @@
 ## Week of Feb 8 - Feb 12, 2016
 - [ ] http://ferd.ca/the-zen-of-erlang.html
-- [ ] http://derek.troywest.com/articles/proximity-and-brevity
+- [x] http://derek.troywest.com/articles/proximity-and-brevity (Closure as a Java REPL)
+- [ ] https://zeroturnaround.com/rebellabs/why-spring-is-winning-the-microservices-game/
 
 ## Week of Feb 1 - Feb 5, 2016
 - [ ] https://github.com/jayway/awaitility (async unit tests)
