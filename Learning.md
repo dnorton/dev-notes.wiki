@@ -6,6 +6,7 @@
 
 + https://medium.com/@mp911de/the-full-stack-developer-b8ed38ecb051
 + https://github.com/braydie/HowToBeAProgrammer
++ https://learnxinyminutes.com/
 
 ### Online Course
 
