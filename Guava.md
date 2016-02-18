@@ -1,10 +1,9 @@
 ## Info
 
 - homepage: https://github.com/google/guava
-- awesome list: 
 
 ### Components
 
 ### Concurrency
 
-- https://github.com/google/guava
+- http://www.javacodegeeks.com/2012/11/google-guava-concurrency-listenablefuture.html
