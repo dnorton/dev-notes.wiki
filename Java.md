@@ -9,6 +9,7 @@
 ## Libraries
 
 - [[Hibernate]]
+- [[Guava]]
 
 ## Notes
 
