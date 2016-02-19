@@ -1,5 +1,8 @@
+## Week of Feb 15- Feb 19, 2016
+- [ ] http://www.devsecops.org/
+
 ## Week of Feb 8 - Feb 12, 2016
-- [ ] http://ferd.ca/the-zen-of-erlang.html
+- [x] http://ferd.ca/the-zen-of-erlang.html
 - [x] http://derek.troywest.com/articles/proximity-and-brevity (Closure as a Java REPL)
 - [ ] https://zeroturnaround.com/rebellabs/why-spring-is-winning-the-microservices-game/
 
