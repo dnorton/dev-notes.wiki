@@ -14,3 +14,7 @@
 ## REST
 
 - [rest.li](http://rest.li/) -- Rest.li is an open source REST framework for building robust, scalable RESTful architectures...
+
+## Blogging
+
+- [[Hugo]]
