@@ -8,11 +8,13 @@
 ## Learn
 
 - [Kotlin Koans](http://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt)
+- [Kotlin Examples](https://github.com/JetBrains/kotlin-examples)
 
 ### Reading List
 
-- [ ] https://kotlinlang.org/docs/reference/java-interop.html
+- [x] https://kotlinlang.org/docs/reference/java-interop.html
 - [ ] http://blog.jetbrains.com/kotlin/2016/01/kotlin-digest-2015/
+- [ ] https://github.com/JetBrains/kotlin-examples/tree/master/gradle/hello-world
 
 ## Notes
 
