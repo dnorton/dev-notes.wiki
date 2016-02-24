@@ -1,5 +1,8 @@
+## Week of Feb 22 - Feb 26, 2016
+- [ ] http://ewanvalentine.io/why-go-solves-so-many-problems-for-web-developers/
+
 ## Week of Feb 15- Feb 19, 2016
-- [ ] http://www.devsecops.org/
+- [x] http://www.devsecops.org/
 - [ ] https://www.youtube.com/watch?v=5_bQ6Dgk6k8 (Creating Your Virtual Data Center AWS re:Invent 2015)
 
 ## Week of Feb 8 - Feb 12, 2016
