@@ -6,10 +6,11 @@
 
 - https://github.com/winterbe/java8-tutorial
 
-## Libraries
+## Libraries and Frameworks
 
 - [[Hibernate]]
 - [[Guava]]
+- [[Spring]]
 
 ## Notes
 
