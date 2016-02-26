@@ -17,7 +17,6 @@
 ### Reading List
 
 - [x] https://kotlinlang.org/docs/reference/java-interop.html
-- [ ] http://blog.jetbrains.com/kotlin/2016/01/kotlin-digest-2015/
 - [ ] https://github.com/JetBrains/kotlin-examples/tree/master/gradle/hello-world
 
 ## Notes
