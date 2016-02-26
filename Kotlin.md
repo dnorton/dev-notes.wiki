@@ -9,6 +9,7 @@
 
 - [Kotlin Koans](http://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt)
 - [Kotlin Examples](https://github.com/JetBrains/kotlin-examples)
+- [Type-Safe Builders](https://kotlinlang.org/docs/reference/type-safe-builders.html)
 
 ## Libraries
 
