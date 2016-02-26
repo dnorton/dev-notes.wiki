@@ -9,7 +9,7 @@
 
 - [Kotlin Koans](http://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt)
 - [Kotlin Examples](https://github.com/JetBrains/kotlin-examples)
-- [Type-Safe Builders](https://kotlinlang.org/docs/reference/type-safe-builders.html)
+
 
 ## Libraries
 
@@ -19,7 +19,7 @@
 
 - [x] https://kotlinlang.org/docs/reference/java-interop.html
 - [ ] https://github.com/JetBrains/kotlin-examples/tree/master/gradle/hello-world
-
+- [ ] [Type-Safe Builders](https://kotlinlang.org/docs/reference/type-safe-builders.html)
 ## Notes
 
 - [Google Docs Notes](https://docs.google.com/document/d/1eQIdWOnJgxHbF_Wf5IrtZvvgH-WRkCgwVTok8y3tQMM/edit?usp=sharing)
