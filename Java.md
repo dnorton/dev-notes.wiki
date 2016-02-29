@@ -11,6 +11,7 @@
 - [[Hibernate]]
 - [[Guava]]
 - [[Spring]]
+- [Spark](http://sparkjava.com/) :+1: 
 
 ## Notes
 
