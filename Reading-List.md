@@ -1,7 +1,10 @@
+## Week of Feb 29 - March 4, 2016
+- [ ] http://nilhcem.github.io/swift-is-like-kotlin/
+
 ## Week of Feb 22 - Feb 26, 2016
 - [ ] https://aws.amazon.com/blogs/aws/migrating-to-amazon-aurora-the-view-from-the-other-side/
 - [ ] http://ewanvalentine.io/why-go-solves-so-many-problems-for-web-developers/
-- [ ] http://www.releasemanagement.org/2016/02/how-to-run-jenkins-from-docker/
+- [x] http://www.releasemanagement.org/2016/02/how-to-run-jenkins-from-docker/
 
 ## Week of Feb 15- Feb 19, 2016
 - [x] http://www.devsecops.org/
