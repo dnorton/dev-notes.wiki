@@ -7,9 +7,9 @@
 ## Notes
 
 + [AWS Google Docs Notes](https://docs.google.com/document/d/1oVgBC2OAvvMYf6M1m6fGV2hDbd-vAZdt_eXD9GmieBo/edit?usp=sharing)
-+ [Developer Course source code](http://bit.ly/dev20-solutions)
++ [AWS Developer Course - source code](http://bit.ly/dev20-solutions)
 
-### Services
+### AWS Services
 
 + [JAWS](https://github.com/jaws-framework/JAWS) -- AWS Serverless Framework
 
