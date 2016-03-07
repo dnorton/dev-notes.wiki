@@ -1,3 +1,6 @@
+## Week of March 7 - March 11, 2016
+- [ ] http://8kmprod.s3.amazonaws.com/wp-content/uploads/2016/02/cloud-formation-template.pdf
+
 ## Week of Feb 29 - March 4, 2016
 - [ ] http://nilhcem.github.io/swift-is-like-kotlin/
 
