@@ -1,4 +1,5 @@
 ## Week of March 7 - March 11, 2016
+- [ ] http://cantrill.io/certification/aws/2015/10/04/passing-the-aws-solutions-architect-professional-exam.html
 - [ ] http://8kmprod.s3.amazonaws.com/wp-content/uploads/2016/02/cloud-formation-template.pdf
 
 ## Week of Feb 29 - March 4, 2016
