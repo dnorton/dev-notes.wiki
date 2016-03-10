@@ -1,4 +1,5 @@
 ## Week of March 7 - March 11, 2016
+- [ ] http://techblog.netflix.com/2016/03/how-we-build-code-at-netflix.html
 - [ ] https://aws.amazon.com/blogs/compute/serverless-testing-with-aws-lambda/
 - [ ] http://karma-runner.github.io/0.12/index.html (Javascript test runner)
 - [ ] http://cantrill.io/certification/aws/2015/10/04/passing-the-aws-solutions-architect-professional-exam.html
