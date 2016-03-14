@@ -1,12 +1,12 @@
 ## Week of March 7 - March 11, 2016
-- [ ] http://techblog.netflix.com/2016/03/how-we-build-code-at-netflix.html
+- [x] http://techblog.netflix.com/2016/03/how-we-build-code-at-netflix.html
 - [ ] https://aws.amazon.com/blogs/compute/serverless-testing-with-aws-lambda/
 - [ ] http://karma-runner.github.io/0.12/index.html (Javascript test runner)
 - [ ] http://cantrill.io/certification/aws/2015/10/04/passing-the-aws-solutions-architect-professional-exam.html
 - [ ] http://8kmprod.s3.amazonaws.com/wp-content/uploads/2016/02/cloud-formation-template.pdf
 
 ## Week of Feb 29 - March 4, 2016
-- [ ] http://nilhcem.github.io/swift-is-like-kotlin/
+- [x] http://nilhcem.github.io/swift-is-like-kotlin/
 
 ## Week of Feb 22 - Feb 26, 2016
 - [ ] https://aws.amazon.com/blogs/aws/migrating-to-amazon-aurora-the-view-from-the-other-side/
