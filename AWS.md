@@ -15,5 +15,5 @@
 
 
 ## Reading
-- [ ] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
+- [x] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
 - [ ] https://aws.amazon.com/blogs/compute/microservices-without-the-servers/
