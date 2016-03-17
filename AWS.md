@@ -15,6 +15,7 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 ## Best Practices
 
 - [EC2 Best Practices](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html)
+- [IAM Best Practices](http://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
 ## Notes
 
