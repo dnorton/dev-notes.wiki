@@ -12,6 +12,10 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 + [List of EC2 Types](https://aws.amazon.com/ec2/instance-types/)
 
+## Best Practices
+
+- [EC2 Best Practices](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html)
+
 ## Notes
 
 + [My AWS Google Docs Notes](https://docs.google.com/document/d/1oVgBC2OAvvMYf6M1m6fGV2hDbd-vAZdt_eXD9GmieBo/edit?usp=sharing) :notebook_with_decorative_cover: 
