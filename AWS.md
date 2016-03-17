@@ -13,13 +13,13 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 ## Notes
 
-+ [AWS Google Docs Notes](https://docs.google.com/document/d/1oVgBC2OAvvMYf6M1m6fGV2hDbd-vAZdt_eXD9GmieBo/edit?usp=sharing)
++ [My AWS Google Docs Notes](https://docs.google.com/document/d/1oVgBC2OAvvMYf6M1m6fGV2hDbd-vAZdt_eXD9GmieBo/edit?usp=sharing) :notebook_with_decorative_cover: 
 + [AWS Developer Course - source code](http://bit.ly/dev20-solutions)
 
 ### AWS Services
 
 + [JAWS](https://github.com/jaws-framework/JAWS) -- AWS Serverless Framework
-
++ <http://cloudacademy.com/blog/aws-cli-10-useful-commands/>
 
 ## Reading
 - [x] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
