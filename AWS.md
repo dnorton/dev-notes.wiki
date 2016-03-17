@@ -4,6 +4,7 @@
 + [AWS Blog](https://aws.amazon.com/blogs/aws/)
 + [aws-awesome](https://github.com/donnemartin/awesome-aws)
 + [/r/aws](https://reddit.com/r/aws)
++ [github: awslabs](https://github.com/awslabs) -- AWS has tons of sample apps, libraries, cookbooks, etc.
 
 My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
