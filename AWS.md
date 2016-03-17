@@ -1,8 +1,9 @@
 # Info
 
 + [home page](http://aws.amazon.com/)
-+ [aws-awesome](https://github.com/donnemartin/awesome-aws)
 + [AWS Blog](https://aws.amazon.com/blogs/aws/)
++ [aws-awesome](https://github.com/donnemartin/awesome-aws)
++ [/r/aws](https://reddit.com/r/aws)
 
 My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
