@@ -4,6 +4,8 @@
 + [aws-awesome](https://github.com/donnemartin/awesome-aws)
 + [AWS Blog](https://aws.amazon.com/blogs/aws/)
 
+My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
+
 ## Reference
 
 + [List of EC2 Types](https://aws.amazon.com/ec2/instance-types/)
