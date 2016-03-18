@@ -3,7 +3,6 @@
 - [ ] https://aws.amazon.com/blogs/compute/serverless-testing-with-aws-lambda/
 - [ ] http://karma-runner.github.io/0.12/index.html (Javascript test runner)
 - [ ] http://cantrill.io/certification/aws/2015/10/04/passing-the-aws-solutions-architect-professional-exam.html
-- [ ] http://8kmprod.s3.amazonaws.com/wp-content/uploads/2016/02/cloud-formation-template.pdf
 
 ## Week of Feb 29 - March 4, 2016
 - [x] http://nilhcem.github.io/swift-is-like-kotlin/
