@@ -22,6 +22,9 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 + [My AWS Google Docs Notes](https://docs.google.com/document/d/1oVgBC2OAvvMYf6M1m6fGV2hDbd-vAZdt_eXD9GmieBo/edit?usp=sharing) :notebook_with_decorative_cover: 
 + [AWS Developer Course - source code](http://bit.ly/dev20-solutions)
 
+## Blogs
+
++ [AWS Startups Blog](https://medium.com/aws-activate-startup-blog)
 ### AWS Services
 
 + [JAWS](https://github.com/jaws-framework/JAWS) -- AWS Serverless Framework
