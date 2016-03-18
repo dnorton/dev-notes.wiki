@@ -37,4 +37,4 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 - [x] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
 - [ ] https://aws.amazon.com/blogs/compute/microservices-without-the-servers/
 - [ ] http://blogs.aws.amazon.com/application-management/post/Tx3EQHDUT8NQT6H/Using-OpsWorks-to-Configure-EC2-instances
-- [ ] - [ ] http://8kmprod.s3.amazonaws.com/wp-content/uploads/2016/02/cloud-formation-template.pdf
+- [ ] http://8kmprod.s3.amazonaws.com/wp-content/uploads/2016/02/cloud-formation-template.pdf
