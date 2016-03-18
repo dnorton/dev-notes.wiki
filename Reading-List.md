@@ -30,7 +30,7 @@
 - [ ] [Robert C. Martin - Clean Architecture (vimeo)](https://vimeo.com/43612849)
 
 ## Week of Jan 19 - Jan 23, 2016
-- [ ] http://beust.com/weblog/2016/01/14/a-close-look-at-kotlins-let/
+- [x] http://beust.com/weblog/2016/01/14/a-close-look-at-kotlins-let/
 
 ## Week of Jan 11 - Jan 15, 2016
 - [x] http://futurice.com/blog/elm-in-the-real-world
