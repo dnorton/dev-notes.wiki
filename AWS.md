@@ -25,12 +25,14 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 ## Blogs
 
 + [AWS Startups Blog](https://medium.com/aws-activate-startup-blog)
-### AWS Services
+
+## AWS Services
 
 + [JAWS](https://github.com/jaws-framework/JAWS) -- AWS Serverless Framework
 + <http://cloudacademy.com/blog/aws-cli-10-useful-commands/>
 
 ## Reading
+
 - [x] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
 - [ ] https://aws.amazon.com/blogs/compute/microservices-without-the-servers/
 - [ ] http://blogs.aws.amazon.com/application-management/post/Tx3EQHDUT8NQT6H/Using-OpsWorks-to-Configure-EC2-instances
