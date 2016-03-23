@@ -34,6 +34,7 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 ## Reading
 
+- [ ] http://snowplowanalytics.com/blog/2015/07/11/aws-lambda-nodejs-example-project-0.1.0-released/
 - [x] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
 - [ ] https://aws.amazon.com/blogs/compute/microservices-without-the-servers/
 - [ ] http://blogs.aws.amazon.com/application-management/post/Tx3EQHDUT8NQT6H/Using-OpsWorks-to-Configure-EC2-instances
