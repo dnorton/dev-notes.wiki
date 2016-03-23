@@ -4,5 +4,7 @@ I don't do much web dev in my current role, but here are few frameworks and tech
 
 ## Javascript
 
+- <https://learnxinyminutes.com/docs/javascript/>
+
 * [[NodeJS]]
 * [Elm](Elm)
