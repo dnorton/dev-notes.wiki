@@ -29,9 +29,14 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 ## AWS Services
 
-+ [JAWS](https://github.com/jaws-framework/JAWS) -- AWS Serverless Framework
 + <http://cloudacademy.com/blog/aws-cli-10-useful-commands/>
 + [Moonshot: CloudFormation and CodeDeploy library](https://dev.acquia.com/blog/opensourcing-moonshot/15/03/2016/9876)
+
+## Serverless Architecture
+
+- http://docs.serverless.com/docs/backstory
++ [JAWS](https://github.com/jaws-framework/JAWS)
+
 
 ## Reading
 
