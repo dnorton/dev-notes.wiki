@@ -1,5 +1,6 @@
 ## Week of March 21- March 25, 2016
 - [ ] https://github.com/sdeleuze/geospatial-messenger
+- [ ] https://blog.de-swaef.eu/the-netflix-stack-using-spring-boot/
 
 ## Week of March 7 - March 11, 2016
 - [x] http://techblog.netflix.com/2016/03/how-we-build-code-at-netflix.html
