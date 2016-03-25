@@ -16,3 +16,7 @@
 ## Notes
 
 - [My Java Notes](https://docs.google.com/document/d/1P68nAfkay0KGi7elw56HflUxoxhCy96uTXtI0ToiImY/edit?usp=sharing)
+
+## Reading List
+
+- [ ] file:///C:/Users/usunoda/Downloads/guava-concurrent-slides.pdf
