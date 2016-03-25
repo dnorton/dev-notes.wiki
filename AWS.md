@@ -41,6 +41,7 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 ## Reading
 
+- [ ] http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/GettingStarted.CreateCluster.html
 - [ ] http://aws.typepad.com/awsaktuell/2013/10/elastic-jboss-as-7-clustering-in-aws-using-ec2-s3-elb-and-chef.html
 - [ ] http://snowplowanalytics.com/blog/2015/07/11/aws-lambda-nodejs-example-project-0.1.0-released/
 - [x] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
