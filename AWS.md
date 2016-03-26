@@ -18,6 +18,7 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 - [IAM Best Practices](http://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 - [Lambda Best Practices](http://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
 - [DynamoDB Best Practices](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/BestPractices.html)
+- [ElastiCache Best Practices](http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/BestPractices.html)
 
 ## Notes
 
