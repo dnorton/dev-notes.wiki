@@ -1,4 +1,5 @@
 ## Week of March 21- March 25, 2016
+- [ ] https://jenkins.io/2.0/
 - [ ] https://github.com/sdeleuze/geospatial-messenger (sample app for Kotlin + Spring Boot applications with a PostgreSQL database)
 - [ ] https://blog.de-swaef.eu/the-netflix-stack-using-spring-boot/
 
