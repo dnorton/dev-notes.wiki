@@ -13,6 +13,7 @@
 ### Tutorials
 
 - [Go Screencasts](http://www.goin5minutes.com/screencasts/index.html)
+- [The Little Go Book](http://openmymind.net/The-Little-Go-Book/)
 
 ### Reading List
 - [ ] https://gist.github.com/ungerik/3731476
