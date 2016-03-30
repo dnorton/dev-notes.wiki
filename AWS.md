@@ -39,10 +39,13 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 - http://docs.serverless.com/docs/backstory
 + [JAWS](https://github.com/jaws-framework/JAWS)
 
+## Courses
+
+- [A Cloud Guru](https://acloud.guru/)
 
 ## Reading
 
-- [ ] http://docs.aws.amazon.com/lambda/latest/dg/vpc-ec.html
+- [x] http://docs.aws.amazon.com/lambda/latest/dg/vpc-ec.html
 - [x] http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/GettingStarted.CreateCluster.html
 - [ ] https://github.com/chef/chef-provisioning-aws
 - [ ] http://aws.typepad.com/awsaktuell/2013/10/elastic-jboss-as-7-clustering-in-aws-using-ec2-s3-elb-and-chef.html
