@@ -9,6 +9,7 @@
 ## Cloud architecture
 
 - [AWS](https://github.com/dnorton/dev-notes/wiki/AWS)
+- [[Azure]]
 - https://netflix.github.io/
 
 ## REST
