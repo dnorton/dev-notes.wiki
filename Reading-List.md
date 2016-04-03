@@ -1,3 +1,6 @@
+## Week of April 4 - April 8, 2016
+- [ ] [Get Started with Node.js YouTube](https://www.youtube.com/attribution_link?a=Cs6AZT3zMLA&u=%2Fwatch%3Fv%3DfQ6dbfab7kc%26feature%3Dshare)
+
 ## Week of March 21- March 25, 2016
 - [ ] https://jenkins.io/2.0/
 - [ ] https://github.com/sdeleuze/geospatial-messenger (sample app for Kotlin + Spring Boot applications with a PostgreSQL database)
