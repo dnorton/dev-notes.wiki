@@ -24,3 +24,7 @@
 
 - see [[Web Development]]
 - [[JSON]]
+
+## Microsoft Windows
+
+- <https://learnxinyminutes.com/docs/powershell/>
