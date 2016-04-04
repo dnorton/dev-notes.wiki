@@ -27,4 +27,4 @@
 
 ## Microsoft Windows
 
-- <https://learnxinyminutes.com/docs/powershell/>
+- [[PowerShell]]
