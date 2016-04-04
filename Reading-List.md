@@ -1,4 +1,5 @@
 ## Week of April 4 - April 8, 2016
+- [ ] [SO: docker or vagrant?](http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment)
 - [ ] [Get Started with Node.js YouTube](https://www.youtube.com/attribution_link?a=Cs6AZT3zMLA&u=%2Fwatch%3Fv%3DfQ6dbfab7kc%26feature%3Dshare)
 
 ## Week of March 21- March 25, 2016
