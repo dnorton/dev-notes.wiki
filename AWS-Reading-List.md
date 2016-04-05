@@ -1,3 +1,5 @@
+## Week of April 4 - April 8 2016
+- [ ] https://java.awsblog.com/post/TxQ4JROAWSCDWU/Managing-Dependencies-in-Gradle-with-AWS-SDK-for-Java-Bill-of-Materials-module-B
 ## Week of March 28 - April 1, 2016
 
 - [ ] http://stackoverflow.com/questions/13484845/what-is-a-good-practice-to-achieve-the-exactly-once-delivery-behavior-with-ama
