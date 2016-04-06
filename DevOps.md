@@ -7,3 +7,8 @@ What is DevOps?
 _https://en.wikipedia.org/wiki/DevOps_
 
 - https://github.com/AcalephStorage/awesome-devops
+
+## Reading List
+
+- [ ] http://thenewstack.io/coreos-is-funding-kubernetes-development-on-aws/
+- [ ] https://railsadventures.wordpress.com/2015/11/15/docker-orchestration-the-full-story/
