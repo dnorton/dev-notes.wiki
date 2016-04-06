@@ -1,11 +1,12 @@
 ## Week of April 4 - April 8 2016
-- [ ] https://java.awsblog.com/post/TxQ4JROAWSCDWU/Managing-Dependencies-in-Gradle-with-AWS-SDK-for-Java-Bill-of-Materials-module-B
+- [ ] http://www.8kmiles.com/blog/27-best-practice-tips-on-amazon-web-services-security-groups/
+- [x] https://java.awsblog.com/post/TxQ4JROAWSCDWU/Managing-Dependencies-in-Gradle-with-AWS-SDK-for-Java-Bill-of-Materials-module-B
 ## Week of March 28 - April 1, 2016
 
 - [ ] http://stackoverflow.com/questions/13484845/what-is-a-good-practice-to-achieve-the-exactly-once-delivery-behavior-with-ama
 - [ ] https://github.com/chef/chef-provisioning-aws
 - [ ] http://aws.typepad.com/awsaktuell/2013/10/elastic-jboss-as-7-clustering-in-aws-using-ec2-s3-elb-and-chef.html
-- [ ] http://snowplowanalytics.com/blog/2015/07/11/aws-lambda-nodejs-example-project-0.1.0-released/
+- [x] http://snowplowanalytics.com/blog/2015/07/11/aws-lambda-nodejs-example-project-0.1.0-released/
 - [x] [DynamoDB Local Dev](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
 - [ ] https://aws.amazon.com/blogs/compute/microservices-without-the-servers/
 - [x] http://8kmprod.s3.amazonaws.com/wp-content/uploads/2016/02/cloud-formation-template.pdf
