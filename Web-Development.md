@@ -11,3 +11,7 @@ I don't do much web dev in my current role, but here are few frameworks and tech
 * [[NodeJS]]
 * [Elm](Elm)
 * [GruntJS](http://gruntjs.com) -- javascript task automation
+
+### GUI in JavaScript
+
+* [Electron by Atom](http://electron.atom.io/)
