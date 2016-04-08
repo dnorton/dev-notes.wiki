@@ -1,4 +1,5 @@
 ## Week of April 4 - April 8, 2016
+- [ ] http://gradle.org/netflix-dependency-management-in-a-complex-world/
 - [ ] [SO: docker or vagrant?](http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment)
 
 ## Week of March 21- March 25, 2016
