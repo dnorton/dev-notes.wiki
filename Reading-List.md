@@ -1,9 +1,9 @@
 ## Week of April 4 - April 8, 2016
 - [ ] http://gradle.org/netflix-dependency-management-in-a-complex-world/
-- [ ] [SO: docker or vagrant?](http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment)
+- [x] [SO: docker or vagrant?](http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment)
 
 ## Week of March 21- March 25, 2016
-- [ ] https://jenkins.io/2.0/
+- [x] https://jenkins.io/2.0/
 - [ ] https://github.com/sdeleuze/geospatial-messenger (sample app for Kotlin + Spring Boot applications with a PostgreSQL database)
 - [ ] https://blog.de-swaef.eu/the-netflix-stack-using-spring-boot/
 
