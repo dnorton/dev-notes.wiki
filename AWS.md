@@ -12,6 +12,10 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 + [List of EC2 Types](https://aws.amazon.com/ec2/instance-types/)
 
+## SDKs
+
++ [boto3 (python)](https://github.com/boto/boto3)
+
 ## Best Practices
 
 - [EC2 Best Practices](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-best-practices.html)
