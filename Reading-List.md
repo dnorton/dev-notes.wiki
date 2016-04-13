@@ -1,5 +1,8 @@
+## Week of April 11 - April 15, 2016
+- [ ] https://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial
+
 ## Week of April 4 - April 8, 2016
-- [ ] http://gradle.org/netflix-dependency-management-in-a-complex-world/
+- [x] http://gradle.org/netflix-dependency-management-in-a-complex-world/
 - [x] [SO: docker or vagrant?](http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment)
 
 ## Week of March 21- March 25, 2016
