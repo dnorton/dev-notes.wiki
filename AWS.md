@@ -27,6 +27,7 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 ## Blogs
 
++ [AWSomeBlog](http://www.awsomeblog.com/)
 + [AWS Startups Blog](https://medium.com/aws-activate-startup-blog)
 
 ## AWS Services
