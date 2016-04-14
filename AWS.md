@@ -11,6 +11,7 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 ## Reference
 
 + [List of EC2 Types](https://aws.amazon.com/ec2/instance-types/)
++ [AWS in Plain English](https://www.expeditedssl.com/aws-in-plain-english)
 
 ## SDKs
 
