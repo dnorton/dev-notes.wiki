@@ -10,6 +10,9 @@ This wiki contains resources and links for the different tools, languages, and r
 - [Web Development](Web Development)
 - [[DevOps]]
 
+### Dev Philosophy
++ http://todogroup.org/ :+1: 
+
 ### My Reading List
 
 - [[Reading List]]
