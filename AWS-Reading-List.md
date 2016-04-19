@@ -1,3 +1,7 @@
+## Week of April 18 - April 22, 2016
+
+- [ ] [Amazon Machine Learning analytics tool webinar](https://publish.awswebcasts.com/content/connect/c1/7/en/events/event/shared/4183083/event_landing.html?connect-session=graysonbreez24nvwwdigsrbngrp&sco-id=26445345&campaign-id=HA&_charset_=utf-8)
+
 ## Week of April 4 - April 8 2016
 - [ ] http://www.8kmiles.com/blog/27-best-practice-tips-on-amazon-web-services-security-groups/
 - [x] https://java.awsblog.com/post/TxQ4JROAWSCDWU/Managing-Dependencies-in-Gradle-with-AWS-SDK-for-Java-Bill-of-Materials-module-B
