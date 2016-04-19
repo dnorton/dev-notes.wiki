@@ -1,13 +1,12 @@
 ## Info
 
-- [/r/devops](https://www.reddit.com/r/devops)
-
 _What is DevOps?_
 
 >DevOps (a clipped compound of "development" and "operations") is a culture, movement or practice that emphasizes the collaboration and communication of both software developers and other information-technology (IT) professionals while automating the process of software delivery and infrastructure changes.  
 
 _https://en.wikipedia.org/wiki/DevOps_
 
+- [/r/devops](https://www.reddit.com/r/devops)
 - https://github.com/AcalephStorage/awesome-devops
 
 ## Reading List
