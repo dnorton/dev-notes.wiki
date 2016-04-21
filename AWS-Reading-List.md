@@ -1,5 +1,6 @@
 ## Week of April 18 - April 22, 2016
 
+- [ ] [DevOps on AWS Deep Dive](http://www.slideshare.net/AmazonWebServices/devops-on-aws-deep-dive-on-continuous-delivery-and-the-aws-developer-tools)
 - [x] [Amazon Machine Learning analytics tool webinar](https://publish.awswebcasts.com/content/connect/c1/7/en/events/event/shared/4183083/event_landing.html?connect-session=graysonbreez24nvwwdigsrbngrp&sco-id=26445345&campaign-id=HA&_charset_=utf-8)
 - [ ] https://dzone.com/articles/sending-amazon-cloudwatch-logs-to-loggly-with-aws
 
