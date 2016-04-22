@@ -14,6 +14,10 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 + [List of EC2 Types](https://aws.amazon.com/ec2/instance-types/)
 + [AWS in Plain English](https://www.expeditedssl.com/aws-in-plain-english)
 
+## CLI
+
++ [Configure CLI Access](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-quick-configuration)
+
 ## SDKs
 
 + [boto3 (python)](https://github.com/boto/boto3)
