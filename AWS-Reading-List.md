@@ -1,5 +1,6 @@
 ## Week of April 25 - April 29, 2016
 - [ ] https://dzone.com/articles/manage-aws-ec2-ssh-access-with-iam
+- [ ] http://www.stelligent.com/automation/security-integration-testing-part-1/
 
 ## Week of April 18 - April 22, 2016
 - [ ] [DevOps on AWS Deep Dive](http://www.slideshare.net/AmazonWebServices/devops-on-aws-deep-dive-on-continuous-delivery-and-the-aws-developer-tools)
