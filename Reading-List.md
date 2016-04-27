@@ -5,7 +5,7 @@
 - [ ] http://stackoverflow.com/questions/5743036/deploy-additional-files-in-gradle-application-plugin
 
 ## Week of April 18 - April 22, 2016
-- [ ] https://github.com/aol/micro-server
+- [x] https://github.com/aol/micro-server
 - [x] http://wildfly-swarm.io :+1: 
 
 ## Week of April 11 - April 15, 2016
