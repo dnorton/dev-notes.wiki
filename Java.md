@@ -1,6 +1,8 @@
 ## Info
 
+- [/r/java](https://reddit.com/r/java)
 - [awesome-java](https://github.com/akullpp/awesome-java)
+- [better awesome-java](https://java.libhunt.com/)
 
 ## Java 8
 
