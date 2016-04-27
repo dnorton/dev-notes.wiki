@@ -1,7 +1,7 @@
 ## Week of April 25 - April 29, 2016
 - [ ] https://cloudonaut.io/event-driven-security-automation/
 - [ ] http://docs.aws.amazon.com/datapipeline/latest/DeveloperGuide/what-is-datapipeline.html
-- [ ] https://dzone.com/articles/manage-aws-ec2-ssh-access-with-iam
+- [ ] https://dzone.com/articles/manage-aws-ec2-ssh-access-with-iam (https://github.com/widdix/aws-ec2-ssh)
 - [ ] http://www.stelligent.com/automation/security-integration-testing-part-1/
 
 ## Week of April 18 - April 22, 2016
