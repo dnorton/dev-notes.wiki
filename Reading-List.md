@@ -1,4 +1,5 @@
 ## Week of April 25 - April 29, 2016
+- [ ] http://www.specialmoves.com/research-and-development/articles/jenkins-and-continuous-integration.html
 - [ ] http://stackoverflow.com/questions/5743036/deploy-additional-files-in-gradle-application-plugin
 
 ## Week of April 18 - April 22, 2016
