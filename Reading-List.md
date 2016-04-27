@@ -5,7 +5,7 @@
 
 ## Week of April 18 - April 22, 2016
 - [ ] https://github.com/aol/micro-server
-- [x] http://wildfly-swarm.io
+- [x] http://wildfly-swarm.io :+1: 
 
 ## Week of April 11 - April 15, 2016
 - [ ] https://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial
