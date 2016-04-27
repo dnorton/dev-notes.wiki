@@ -1,10 +1,11 @@
 ## Week of April 25 - April 29, 2016
+- [ ] http://blog.takipi.com/java-micro-frameworks-the-new-trend-you-cant-ignore/
 - [ ] http://www.specialmoves.com/research-and-development/articles/jenkins-and-continuous-integration.html
 - [ ] http://stackoverflow.com/questions/5743036/deploy-additional-files-in-gradle-application-plugin
 
 ## Week of April 18 - April 22, 2016
 - [ ] https://github.com/aol/micro-server
-- [ ] http://wildfly-swarm.io
+- [x] http://wildfly-swarm.io
 
 ## Week of April 11 - April 15, 2016
 - [ ] https://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial
