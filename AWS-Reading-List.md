@@ -1,4 +1,5 @@
 ## Week of April 25 - April 29, 2016
+- [ ] [AWS Discovery Info](https://aws.amazon.com/about-aws/whats-new/2016/04/aws-application-discovery-service/?sc_channel=sm&sc_campaign=launches_2016&sc_publisher=tw_go&sc_content=chi_summit_app_disc_serv&sc_country=global&sc_geo=global&sc_category=app_disc_serv&adbsc=social_launches_20160419_60699016&adbid=722462891194978304&adbpl=tw&adbpr=66780587)
 - [ ] https://cloudonaut.io/event-driven-security-automation/
 - [ ] http://docs.aws.amazon.com/datapipeline/latest/DeveloperGuide/what-is-datapipeline.html
 - [ ] https://dzone.com/articles/manage-aws-ec2-ssh-access-with-iam (https://github.com/widdix/aws-ec2-ssh)
