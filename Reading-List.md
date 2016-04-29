@@ -1,6 +1,7 @@
 ## Week of April 25 - April 29, 2016
+- [ ] https://dzone.com/articles/amazonsqs-and-spring-messaging
 - [ ] https://wildfly-swarm.gitbooks.io/wildfly-swarm-users-guide/content/getting-started/basics.html
-- [ ] http://blog.takipi.com/java-micro-frameworks-the-new-trend-you-cant-ignore/
+- [x] http://blog.takipi.com/java-micro-frameworks-the-new-trend-you-cant-ignore/
 - [ ] http://www.specialmoves.com/research-and-development/articles/jenkins-and-continuous-integration.html
 - [ ] http://stackoverflow.com/questions/5743036/deploy-additional-files-in-gradle-application-plugin
 
