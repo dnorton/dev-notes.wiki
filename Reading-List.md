@@ -1,3 +1,6 @@
+## Week of May 2 - May 6, 2016
+- [ ] https://blog.frankel.ch/code-improvement-kotlin
+
 ## Week of April 25 - April 29, 2016
 - [ ] https://dzone.com/articles/amazonsqs-and-spring-messaging
 - [ ] https://wildfly-swarm.gitbooks.io/wildfly-swarm-users-guide/content/getting-started/basics.html
