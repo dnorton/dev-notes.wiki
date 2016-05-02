@@ -1,5 +1,6 @@
 ## Week of May 2 - May 6, 2016
 - [ ] https://blog.frankel.ch/code-improvement-kotlin
+- [ ] https://peter.bourgon.org/go-best-practices-2016/
 
 ## Week of April 25 - April 29, 2016
 - [ ] https://dzone.com/articles/amazonsqs-and-spring-messaging
