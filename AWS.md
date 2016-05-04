@@ -20,7 +20,7 @@ My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
 
 ## SDKs
 
-+ [boto3 (python)](https://github.com/boto/boto3)
++ [boto3 (python)](https://github.com/boto/boto3) - ([documentation](http://boto3.readthedocs.io/en/latest/index.html))
 
 ## Best Practices
 
