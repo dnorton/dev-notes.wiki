@@ -3,6 +3,10 @@
 - [/r/python](https://www.reddit.com/r/python)
 - [awesome-python](https://github.com/vinta/awesome-python) or [better awesome-python](http://python.libhunt.com/)
 
+## Python 2 vs 3
+
+- http://python-future.org/compatible_idioms.html
+
 ## SSL verification
 
 - http://docs.python-requests.org/en/latest/user/advanced/#ssl-cert-verification
