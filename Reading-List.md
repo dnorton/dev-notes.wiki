@@ -1,4 +1,5 @@
 ## Week of May 9 - May 13, 2016
+- [ ] https://www.youtube.com/watch?v=BTdTEe9QL5k&t=1s
 - [ ] [JBoss EAP Messaging Recovery](https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/5/html-single/Messaging_User_Guide/index.html#recovery)
 
 ## Week of May 2 - May 6, 2016
