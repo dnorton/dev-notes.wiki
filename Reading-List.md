@@ -1,5 +1,6 @@
 ## Week of May 9 - May 13, 2016
-- [ ] https://www.oreilly.com/ideas/5-reasons-you-need-to-learn-to-write-python-decorators
+- [ ] https://dzone.com/articles/jpa-hibernate-alternatives
+- [x] https://www.oreilly.com/ideas/5-reasons-you-need-to-learn-to-write-python-decorators
 - [ ] https://www.youtube.com/watch?v=BTdTEe9QL5k&t=1s
 - [ ] [JBoss EAP Messaging Recovery](https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/5/html-single/Messaging_User_Guide/index.html#recovery)
 
