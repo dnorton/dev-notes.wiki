@@ -1,4 +1,5 @@
 ## Week of May 9 - May 13, 2016
+- [ ] http://aws.amazon.com/articles/2850096021478074
 - [ ] http://engineering.monsanto.com/2015/07/10/cloudformation-template-generator/
 - [ ] http://engineering.sharethrough.com/blog/2016/05/06/i-am-secure-therefore-iam/
 
