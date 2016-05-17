@@ -1,3 +1,6 @@
+## Week of May 16 - May 20, 2016
+- [ ] https://aws.amazon.com/blogs/apn/aws-codedeploy-deployments-with-hashicorp-consul/
+
 ## Week of May 9 - May 13, 2016
 - [ ] http://aws.amazon.com/articles/2850096021478074
 - [ ] http://engineering.monsanto.com/2015/07/10/cloudformation-template-generator/
