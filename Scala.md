@@ -3,6 +3,7 @@
 - homepage: <http://www.scala-lang.org/>
 - reddit: [/r/scala](https://www.reddit.com/r/scala/)
 - awesome list: [awesome-scala](https://github.com/lauris/awesome-scala)
+- more awesome: [scala-list](https://scala.libhunt.com/)
 ### Getting Started
 
 - [Twitter's Scala School](http://twitter.github.io/scala_school/index.html)
