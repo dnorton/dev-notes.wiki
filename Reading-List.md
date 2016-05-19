@@ -1,4 +1,5 @@
 ## Week of May 16 - May 20, 2016
+- [ ] [JBoss EAP AMI on AWS](https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/5/html/Getting_Started_on_Amazon_EC2/sid-14352976.html)
 - [ ] https://www.peterbe.com/plog/deco
 
 ## Week of May 9 - May 13, 2016
