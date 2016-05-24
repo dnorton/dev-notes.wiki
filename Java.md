@@ -15,6 +15,10 @@
 - [[Spring]]
 - [Spark](http://sparkjava.com/) :+1: 
 
+## Application Server
+
+- [[JBossEAP]]
+
 ## Notes
 
 - [My Java Notes](https://docs.google.com/document/d/1P68nAfkay0KGi7elw56HflUxoxhCy96uTXtI0ToiImY/edit?usp=sharing)
