@@ -1,5 +1,5 @@
 ## Week of May 23 - May 27, 2016
-- [ ] [bitbucket pipelines](https://blog.bitbucket.org/2016/05/24/introducing-bitbucket-pipelines-beta-continuous-delivery-built-within-bitbucket/?utm_source=twitter&utm_medium=social&utm_campaign=bitbucket_bitbucket-pipelines-bitbucket)
+- [x] [bitbucket pipelines](https://blog.bitbucket.org/2016/05/24/introducing-bitbucket-pipelines-beta-continuous-delivery-built-within-bitbucket/?utm_source=twitter&utm_medium=social&utm_campaign=bitbucket_bitbucket-pipelines-bitbucket)
 
 ## Week of May 16 - May 20, 2016
 - [ ] [JBoss EAP AMI on AWS](https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/5/html/Getting_Started_on_Amazon_EC2/sid-14352976.html)
