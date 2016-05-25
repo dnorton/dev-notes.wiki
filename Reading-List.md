@@ -1,5 +1,6 @@
 ## Week of May 23 - May 27, 2016
 - [x] [bitbucket pipelines](https://blog.bitbucket.org/2016/05/24/introducing-bitbucket-pipelines-beta-continuous-delivery-built-within-bitbucket/?utm_source=twitter&utm_medium=social&utm_campaign=bitbucket_bitbucket-pipelines-bitbucket)
+- [ ] [How to Encrypt S3 using AWS KMS](http://blogs.aws.amazon.com/security/post/Tx1XVNEO1G6VT04/How-to-Use-the-REST-API-to-Encrypt-S3-Objects-by-Using-AWS-KMS)
 
 ## Week of May 16 - May 20, 2016
 - [ ] [JBoss EAP AMI on AWS](https://access.redhat.com/documentation/en-US/JBoss_Enterprise_Application_Platform/5/html/Getting_Started_on_Amazon_EC2/sid-14352976.html)
