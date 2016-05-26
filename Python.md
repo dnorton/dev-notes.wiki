@@ -16,3 +16,7 @@
 ## Resources/Articles
 
 - [Proper Structure of a Project](http://docs.python-guide.org/en/latest/writing/structure/)
+
+## Libraries
+
+- [rx.py](https://github.com/ReactiveX/RxPY) -- async programming
