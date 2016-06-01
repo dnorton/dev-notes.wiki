@@ -3,6 +3,7 @@
 - [/r/java](https://reddit.com/r/java)
 - [awesome-java](https://github.com/akullpp/awesome-java)
 - [better awesome-java](https://java.libhunt.com/)
+- [Java Design Patterns](https://github.com/iluwatar/java-design-patterns/)
 
 ## Java 8
 
