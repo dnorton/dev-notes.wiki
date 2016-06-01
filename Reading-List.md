@@ -1,3 +1,6 @@
+# Week of May 30 - June 3, 2016
+- [ ] https://dzone.com/articles/microservices-spring-boot-way
+ 
 ## Week of May 23 - May 27, 2016
 - [x] [bitbucket pipelines](https://blog.bitbucket.org/2016/05/24/introducing-bitbucket-pipelines-beta-continuous-delivery-built-within-bitbucket/?utm_source=twitter&utm_medium=social&utm_campaign=bitbucket_bitbucket-pipelines-bitbucket)
 - [x] [How to Encrypt S3 using AWS KMS](http://blogs.aws.amazon.com/security/post/Tx1XVNEO1G6VT04/How-to-Use-the-REST-API-to-Encrypt-S3-Objects-by-Using-AWS-KMS)
