@@ -1,5 +1,8 @@
+## Week of May 30 - June 3, 2016
+- [ ] https://tech.yplanapp.com/2016/05/27/deploying-amazon-lambda-functions-with-ansible/
+
 ## Week of May 23 - May 27, 2016
-- [ ] http://eng.tapjoy.com/blog-list/abstracting-s3-for-fun-and-profit-in-go
+- [x] http://eng.tapjoy.com/blog-list/abstracting-s3-for-fun-and-profit-in-go
 
 ## Week of May 16 - May 20, 2016
 - [ ] https://aws.amazon.com/blogs/apn/aws-codedeploy-deployments-with-hashicorp-consul/
