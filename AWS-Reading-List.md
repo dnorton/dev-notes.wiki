@@ -1,5 +1,6 @@
 ## Week of May 30 - June 3, 2016
 - [ ] https://tech.yplanapp.com/2016/05/27/deploying-amazon-lambda-functions-with-ansible/
+- [ ] http://www.eq8.eu/blogs/25-common-aws-elastic-beanstalk-docker-issues-and-solutions
 
 ## Week of May 23 - May 27, 2016
 - [x] http://eng.tapjoy.com/blog-list/abstracting-s3-for-fun-and-profit-in-go
