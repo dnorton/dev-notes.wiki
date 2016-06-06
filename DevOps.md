@@ -9,6 +9,10 @@ _https://en.wikipedia.org/wiki/DevOps_
 - [/r/devops](https://www.reddit.com/r/devops)
 - https://github.com/AcalephStorage/awesome-devops
 
+------
+
+- [AWS DevOps](http://aws.amazon.com/devops/)
+
 ## Reading List
 
 - [ ] [AWS DevOps](https://d0.awsstatic.com/whitepapers/AWS_DevOps.pdf)
