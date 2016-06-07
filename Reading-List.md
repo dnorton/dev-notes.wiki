@@ -1,4 +1,7 @@
-# Week of May 30 - June 3, 2016
+## Week of June 6 - June 10, 2016
+- [ ] http://programmers.stackexchange.com/questions/67931/how-do-you-handle-database-change-deployments
+
+## Week of May 30 - June 3, 2016
 - [ ] https://dzone.com/articles/microservices-spring-boot-way
  
 ## Week of May 23 - May 27, 2016
