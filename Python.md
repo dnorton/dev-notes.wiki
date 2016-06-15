@@ -17,6 +17,7 @@
 
 - [Proper Structure of a Project](http://docs.python-guide.org/en/latest/writing/structure/)
 - [Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393/ch01.html)
+- [Python Generators](https://wiki.python.org/moin/Generators)
 
 ## Libraries
 
