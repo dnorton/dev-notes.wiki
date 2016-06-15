@@ -1,3 +1,6 @@
+## Week of June 13 - June 17, 2016
+- [ ] https://segment.com/blog/the-segment-aws-stack/
+
 ## Week of May 30 - June 3, 2016
 - [ ] https://tech.yplanapp.com/2016/05/27/deploying-amazon-lambda-functions-with-ansible/
 - [ ] http://www.eq8.eu/blogs/25-common-aws-elastic-beanstalk-docker-issues-and-solutions
