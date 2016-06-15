@@ -1,6 +1,7 @@
 ## Week of June 13 - June 17, 2016
 - [ ] http://elixir-lang.org/
 - [ ] http://getmesh.io/Blog/Functional+Performance+Tests+For+Java
+- [ ] https://github.com/ghale/gradle-jenkins-plugin/wiki
 
 ## Week of June 6 - June 10, 2016
 - [ ] http://programmers.stackexchange.com/questions/67931/how-do-you-handle-database-change-deployments
