@@ -2,6 +2,7 @@
 - [ ] http://elixir-lang.org/
 - [ ] http://getmesh.io/Blog/Functional+Performance+Tests+For+Java
 - [ ] https://github.com/ghale/gradle-jenkins-plugin/wiki
+- [ ] https://tpinecone.gitbooks.io/build-a-bot-workshop/content/
 
 ## Week of June 6 - June 10, 2016
 - [ ] http://programmers.stackexchange.com/questions/67931/how-do-you-handle-database-change-deployments
