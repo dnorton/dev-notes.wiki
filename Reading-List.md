@@ -11,7 +11,7 @@
 - [ ] http://programmers.stackexchange.com/questions/67931/how-do-you-handle-database-change-deployments
 
 ## Week of May 30 - June 3, 2016
-- [ ] https://dzone.com/articles/microservices-spring-boot-way
+- [x] https://dzone.com/articles/microservices-spring-boot-way
  
 ## Week of May 23 - May 27, 2016
 - [x] [bitbucket pipelines](https://blog.bitbucket.org/2016/05/24/introducing-bitbucket-pipelines-beta-continuous-delivery-built-within-bitbucket/?utm_source=twitter&utm_medium=social&utm_campaign=bitbucket_bitbucket-pipelines-bitbucket)
