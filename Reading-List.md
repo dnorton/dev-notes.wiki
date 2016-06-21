@@ -1,3 +1,6 @@
+## Week of June 20 - June 24, 2016
+- [ ] http://shipilev.net/blog/2016/close-encounters-of-jmm-kind/
+
 ## Week of June 13 - June 17, 2016
 - [ ] http://elixir-lang.org/
 - [ ] http://getmesh.io/Blog/Functional+Performance+Tests+For+Java
