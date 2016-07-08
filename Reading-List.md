@@ -1,3 +1,6 @@
+## Week of July 4 - July 8, 2016
+- [ ] http://nedbatchelder.com/text/unipain/unipain.html#25
+
 ## Week of June 20 - June 24, 2016
 - [ ] http://shipilev.net/blog/2016/close-encounters-of-jmm-kind/
 
