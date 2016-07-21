@@ -1,3 +1,6 @@
+## Week of July 18 - July 22, 2016
+- [ ] [python: Stop Writing Classes](https://www.youtube.com/watch?v=o9pEzgHorH0)
+
 ## Week of July 4 - July 8, 2016
 - [ ] http://nedbatchelder.com/text/unipain/unipain.html#25
 
