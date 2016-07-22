@@ -4,6 +4,7 @@
 - [awesome-python](https://github.com/vinta/awesome-python) or [better awesome-python](http://python.libhunt.com/)
 - [The Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/)
 - [Python 2 Documentation](https://docs.python.org/2.7/)
+- [Full Stack Python](https://www.fullstackpython.com)
 
 ## Python 2 vs 3
 
