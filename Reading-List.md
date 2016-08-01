@@ -1,3 +1,6 @@
+## Week of August 1 - August 5, 2016
+- [ ] http://www.displaymate.com/Apple_Watch_ShootOut_1.htm
+
 ## Week of July 25 - July 29, 2016
 - [ ] http://www.nextplatform.com/2016/07/27/first-kill-servers/
 
