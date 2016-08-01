@@ -3,7 +3,7 @@
 
 ## Week of July 4 - July 8, 2016
 - [ ] http://garbe.io/blog/2016/07/05/unboxing-the-new-docker-for-aws-beta/
-- [ ] https://bentolor.github.io/java9-in-action/#/
+- [x] https://bentolor.github.io/java9-in-action/#/
 - [ ] https://medium.com/@CloudSploit/we-made-the-whole-company-serverless-5a91c27cd8c4#.ucpnd9niw
 
 ## Week of June 13 - June 17, 2016
