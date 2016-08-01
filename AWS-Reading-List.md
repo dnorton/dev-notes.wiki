@@ -1,3 +1,6 @@
+## Week of August 1 - August 5, 2016
+- [ ] https://cloudonaut.io/your-aws-account-is-a-mess-learn-how-to-fix-it/
+
 ## Week of July 4 - July 8, 2016
 - [ ] http://garbe.io/blog/2016/07/05/unboxing-the-new-docker-for-aws-beta/
 - [ ] https://bentolor.github.io/java9-in-action/#/
