@@ -23,3 +23,7 @@
 ## Libraries
 
 - [rx.py](https://github.com/ReactiveX/RxPY) -- async programming
+
+### Github Projects
+
+- https://github.com/gboeing/urban-data-science
