@@ -23,6 +23,7 @@
 ## Libraries
 
 - [rx.py](https://github.com/ReactiveX/RxPY) -- async programming
+- [IPython](https://ipython.org/) -- a rich architecture for interactive computing
 
 ### Github Projects
 
