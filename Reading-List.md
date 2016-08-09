@@ -1,3 +1,6 @@
+## Week of August 8 - August 12, 2016
+- [ ] http://www.scipy-lectures.org/
+
 ## Week of August 1 - August 5, 2016
 - [ ] http://www.displaymate.com/Apple_Watch_ShootOut_1.htm
 
