@@ -1,5 +1,6 @@
 ## Week of August 8 - August 12, 2016
 - [ ] https://3e8.io/2016/lessons-learned-using-aws-codedeploy-with-auto-scaling-groups/
+
 ## Week of August 1 - August 5, 2016
 - [x] https://cloudonaut.io/your-aws-account-is-a-mess-learn-how-to-fix-it/
 
