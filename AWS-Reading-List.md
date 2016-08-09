@@ -1,10 +1,12 @@
+## Week of August 8 - August 12, 2016
+- [ ] https://3e8.io/2016/lessons-learned-using-aws-codedeploy-with-auto-scaling-groups/
 ## Week of August 1 - August 5, 2016
-- [ ] https://cloudonaut.io/your-aws-account-is-a-mess-learn-how-to-fix-it/
+- [x] https://cloudonaut.io/your-aws-account-is-a-mess-learn-how-to-fix-it/
 
 ## Week of July 4 - July 8, 2016
 - [ ] http://garbe.io/blog/2016/07/05/unboxing-the-new-docker-for-aws-beta/
 - [x] https://bentolor.github.io/java9-in-action/#/
-- [ ] https://medium.com/@CloudSploit/we-made-the-whole-company-serverless-5a91c27cd8c4#.ucpnd9niw
+- [x] https://medium.com/@CloudSploit/we-made-the-whole-company-serverless-5a91c27cd8c4#.ucpnd9niw
 
 ## Week of June 13 - June 17, 2016
 - [ ] https://segment.com/blog/the-segment-aws-stack/
