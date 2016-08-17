@@ -16,6 +16,11 @@
 - [[Spring]]
 - [Spark](http://sparkjava.com/) :+1: 
 
+## Testing
+
+- [JUnit 5 info](http://blog.codefx.org/libraries/junit-5-dynamic-tests/)
+- [More JUnit 5 info](https://www.infoq.com/articles/JUnit-5-Early-Test-Drive)
+
 ## Application Server
 
 - [[JBossEAP]]
