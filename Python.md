@@ -29,6 +29,10 @@
 - [rx.py](https://github.com/ReactiveX/RxPY) -- async programming
 - [IPython](https://ipython.org/) -- a rich architecture for interactive computing
 
+### Data Analysis
+
+- [Panda cheatsheet](https://www.analyticsvidhya.com/blog/2015/07/11-steps-perform-data-analysis-pandas-python/)
+
 ### Github Projects
 
 - https://github.com/gboeing/urban-data-science
