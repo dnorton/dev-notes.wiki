@@ -14,9 +14,10 @@
 
 - http://docs.python-requests.org/en/latest/user/advanced/#ssl-cert-verification
 
-## Data Analysis
+### Data Analysis
 
 - [pandana](https://udst.github.io/pandana/)
+- [Panda cheatsheet](https://www.analyticsvidhya.com/blog/2015/07/11-steps-perform-data-analysis-pandas-python/)
 
 ## Resources/Articles
 
@@ -28,10 +29,6 @@
 
 - [rx.py](https://github.com/ReactiveX/RxPY) -- async programming
 - [IPython](https://ipython.org/) -- a rich architecture for interactive computing
-
-### Data Analysis
-
-- [Panda cheatsheet](https://www.analyticsvidhya.com/blog/2015/07/11-steps-perform-data-analysis-pandas-python/)
 
 ### Github Projects
 
