@@ -1,3 +1,7 @@
+## Week of August 22 - August 26, 2016
+- [ ] https://blog.modeanalytics.com/python-data-cleaning-libraries/
+- [ ] https://lists.freebsd.org/pipermail/freebsd-current/2010-August/019310.html
+
 ## Week of August 8 - August 12, 2016
 - [ ] http://www.scipy-lectures.org/
 
