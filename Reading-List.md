@@ -123,7 +123,7 @@
 
 ## Week of Dec 7 - Dec 11, 2015
 - [x] http://12factor.net/
-- [ ] http://www.slideshare.net/AmazonWebServices/devops-at-amazon-a-look-at-our-tools-and-processes
+- [x] http://www.slideshare.net/AmazonWebServices/devops-at-amazon-a-look-at-our-tools-and-processes
 
 ## Week of Nov 30 - Dec 4, 2015
 - [x] http://adventofcode.com/
