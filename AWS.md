@@ -7,13 +7,18 @@
 + [github: awslabs](https://github.com/awslabs) -- AWS has tons of sample apps, libraries, cookbooks, etc.
 + [All AWS Github Projects](http://amzn.github.io/)
 
-My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
+My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>  
 SCOR sign-in: <https://scor.signin.aws.amazon.com/console>
 
 ## Reference
 
 + [List of EC2 Types](https://aws.amazon.com/ec2/instance-types/)
 + [AWS in Plain English](https://www.expeditedssl.com/aws-in-plain-english)
++ [Get Meta-Data for an Instance](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-metadata.html)
+
+```
+curl http://169.254.169.254/latest/meta-data/  
+```
 
 ## CLI
 
