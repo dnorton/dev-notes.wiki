@@ -8,6 +8,7 @@
 + [All AWS Github Projects](http://amzn.github.io/)
 
 My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>
+SCOR sign-in: <https://scor.signin.aws.amazon.com/console>
 
 ## Reference
 
