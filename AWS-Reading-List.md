@@ -13,7 +13,7 @@
 - [x] https://medium.com/@CloudSploit/we-made-the-whole-company-serverless-5a91c27cd8c4#.ucpnd9niw
 
 ## Week of June 13 - June 17, 2016
-- [ ] https://segment.com/blog/the-segment-aws-stack/
+- [x] https://segment.com/blog/the-segment-aws-stack/
 
 ## Week of May 30 - June 3, 2016
 - [ ] https://tech.yplanapp.com/2016/05/27/deploying-amazon-lambda-functions-with-ansible/
