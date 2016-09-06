@@ -1,3 +1,6 @@
+## Week of September 5 - September 9, 2016
+- [ ] [Authenticated CloudFormation Downloads](https://blogs.aws.amazon.com/application-management/post/Tx3LKFZ27CWZBKO/Authenticated-File-Downloads-with-CloudFormation0
+
 ## Week of August 8 - August 12, 2016
 - [ ] https://3e8.io/2016/lessons-learned-using-aws-codedeploy-with-auto-scaling-groups/
 
