@@ -52,6 +52,10 @@ curl http://169.254.169.254/latest/meta-data/
 + <http://cloudacademy.com/blog/aws-cli-10-useful-commands/>
 + [Moonshot: CloudFormation and CodeDeploy library](https://dev.acquia.com/blog/opensourcing-moonshot/15/03/2016/9876)
 
+### CloudFormation
+
++ [AWS Doc: Use CF to create IAM Role](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/quickref-iam.html#scenarios-iamroles)
+
 ## Serverless Architecture
 
 - http://docs.serverless.com/docs/backstory
