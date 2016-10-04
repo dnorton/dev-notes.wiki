@@ -68,3 +68,7 @@ curl http://169.254.169.254/latest/meta-data/
 ## Reading
 
 - [[AWS Reading List]]
+
+## Deep Dive
+
+[[Notes on Linux to AD]]
