@@ -1,3 +1,6 @@
+## Week of October 24 - 28, 2016
+- [ ] https://cloudonaut.io/aws-cloudformation-update-evaluation-yaml-cross-stack-references-simplified-substitution/
+
 ## Week of October 17 - 21, 2016
 - [ ] https://www.trek10.com/blog/cloudformation-yaml-and-why-its-awesome/
 
