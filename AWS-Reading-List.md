@@ -1,8 +1,9 @@
 ## Week of October 24 - 28, 2016
-- [ ] https://cloudonaut.io/aws-cloudformation-update-evaluation-yaml-cross-stack-references-simplified-substitution/
+- [ ] https://github.com/awslabs/chalice
+- [x] https://cloudonaut.io/aws-cloudformation-update-evaluation-yaml-cross-stack-references-simplified-substitution/
 
 ## Week of October 17 - 21, 2016
-- [ ] https://www.trek10.com/blog/cloudformation-yaml-and-why-its-awesome/
+- [x] https://www.trek10.com/blog/cloudformation-yaml-and-why-its-awesome/
 
 ## Week of September 5 - September 9, 2016
 - [ ] [Authenticated CloudFormation Downloads](https://blogs.aws.amazon.com/application-management/post/Tx3LKFZ27CWZBKO/Authenticated-File-Downloads-with-CloudFormation)
