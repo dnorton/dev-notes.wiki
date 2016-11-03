@@ -36,6 +36,7 @@ curl http://169.254.169.254/latest/meta-data/
 - [Lambda Best Practices](http://docs.aws.amazon.com/lambda/latest/dg/best-practices.html)
 - [DynamoDB Best Practices](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/BestPractices.html)
 - [ElastiCache Best Practices](http://docs.aws.amazon.com/AmazonElastiCache/latest/UserGuide/BestPractices.html)
+- [CloudFormation Best Practices](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/best-practices.html)
 
 ## Notes
 
