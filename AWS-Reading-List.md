@@ -1,5 +1,8 @@
+## Week of Nov 8 - 12, 2016
+- [ ] https://aws.amazon.com/blogs/aws/codepipeline-update-build-continuous-delivery-workflows-for-cloudformation-stacks/
+
 ## Week of October 24 - 28, 2016
-- [ ] https://github.com/awslabs/chalice
+- [x] https://github.com/awslabs/chalice
 - [x] https://cloudonaut.io/aws-cloudformation-update-evaluation-yaml-cross-stack-references-simplified-substitution/
 
 ## Week of October 17 - 21, 2016
