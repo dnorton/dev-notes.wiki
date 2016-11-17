@@ -56,11 +56,14 @@ curl http://169.254.169.254/latest/meta-data/
 
 ### CloudFormation
 
++ [[CloudFormation]]
+
 _make this its own page_
 
 + [AWS Doc: Use CF to create IAM Role](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/quickref-iam.html#scenarios-iamroles)
 + [AWS Blog: YAML Support](https://aws.amazon.com/blogs/aws/aws-cloudformation-update-yaml-cross-stack-references-simplified-substitution/)
 + [AWS CloudFormation Template Examples](https://github.com/awslabs/aws-cloudformation-templates)
++ [Nested Templates](https://aws.amazon.com/blogs/devops/use-nested-stacks-to-create-reusable-templates-and-support-role-specialization/)
 
 ## Serverless Architecture
 
