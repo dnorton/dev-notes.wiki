@@ -1,6 +1,7 @@
 ## IDEs and Text Editors
 
 - [[IntelliJ]]
+- [[VSCode]]
 
 ## Agile Development
 
