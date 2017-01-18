@@ -1,3 +1,6 @@
+## Week of Feb 16 - 20, 2017
+- [ ] https://engineering.riotgames.com/news/putting-jenkins-docker-container
+
 ## Week of Nov 8 - 12, 2016
 - [ ] https://aws.amazon.com/blogs/aws/codepipeline-update-build-continuous-delivery-workflows-for-cloudformation-stacks/
 
