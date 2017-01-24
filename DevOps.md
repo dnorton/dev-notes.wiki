@@ -20,7 +20,7 @@ _https://en.wikipedia.org/wiki/DevOps_
 
 ## Reading List
 
-- [ ] [AWS DevOps](https://d0.awsstatic.com/whitepapers/AWS_DevOps.pdf)
-- [ ] http://thenewstack.io/coreos-is-funding-kubernetes-development-on-aws/
+- [ ] https://itpeernetwork.intel.com/devops-tools-automation/
+- [x] [AWS DevOps](https://d0.awsstatic.com/whitepapers/AWS_DevOps.pdf)
 - [ ] https://railsadventures.wordpress.com/2015/11/15/docker-orchestration-the-full-story/
 - [ ] https://railsadventures.wordpress.com/2015/12/06/why-we-chose-kubernetes-over-ecs/
