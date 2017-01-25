@@ -9,11 +9,10 @@ _https://en.wikipedia.org/wiki/DevOps_
 - [/r/devops](https://www.reddit.com/r/devops)
    - https://github.com/Leo-G/DevopsWiki
 - https://github.com/AcalephStorage/awesome-devops
+- [DevOps @ AWS](http://aws.amazon.com/devops/)
+
+## Resources
 - [DevOps Library](https://www.devopslibrary.com/)
-
-------
-
-- [AWS DevOps](http://aws.amazon.com/devops/)
 
 ## Tools 
 
