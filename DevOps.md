@@ -7,6 +7,7 @@ _What is DevOps?_
 _https://en.wikipedia.org/wiki/DevOps_
 
 - [/r/devops](https://www.reddit.com/r/devops)
+   - https://github.com/Leo-G/DevopsWiki
 - https://github.com/AcalephStorage/awesome-devops
 - [DevOps Library](https://www.devopslibrary.com/)
 
