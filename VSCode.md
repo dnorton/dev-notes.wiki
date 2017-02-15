@@ -7,4 +7,4 @@
 
 * `Ctl + Shift + P` -- show all commands
 * `Ctl + K, Ctl + O` -- open folder
-* `Ctl + \`` -- toggle terminal
+* ```Ctl + ` ``` -- toggle terminal
