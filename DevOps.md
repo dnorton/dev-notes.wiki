@@ -18,6 +18,10 @@ _https://en.wikipedia.org/wiki/DevOps_
 
 - [[Jenkins]]
 
+## Telemetry
+
+- [ ] http://snap-telemetry.io/
+
 ## Reading List
 
 - [ ] https://itpeernetwork.intel.com/devops-tools-automation/
