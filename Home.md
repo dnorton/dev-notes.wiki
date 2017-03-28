@@ -2,12 +2,12 @@ Welcome to my **[dev-notes](https://github.com/dnorton/dev-notes)** wiki! :wave:
 
 This wiki contains resources and links for the different tools, languages, and reference materials that I use day to day as a software engineer.  Here are the high level sections.
 
-- [Programming Languages](Programming Languages)  
-- [Reference Materials](Reference Materials)
-- [Continual Learning](Learning)
-- [Tools and Processes](Tools and Processes)
-- [Computer Science](Computer Science)
-- [Web Development](Web Development)
+- [[Programming Languages]]
+- [[Reference Materials]]
+- [[Continual Learning]]
+- [[Tools and Processes]]
+- [[Computer Science]]
+- [[Web Development]]
 - [[DevOps]]
 
 ### Dev Philosophy
