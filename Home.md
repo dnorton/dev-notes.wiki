@@ -4,7 +4,7 @@ This wiki contains resources and links for the different tools, languages, and r
 
 - [[Programming Languages]]
 - [[Reference Materials]]
-- [[Continual Learning]]
+- [[Learning]]
 - [[Tools and Processes]]
 - [[Computer Science]]
 - [[Web Development]]
