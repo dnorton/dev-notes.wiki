@@ -8,3 +8,7 @@
 ## Courses
 
 - [Udemy: Complete Jenkins](https://www.udemy.com/the-complete-jenkins-course-for-developers-and-devops/)
+
+## Pipelines
+
+- [Handbook: Pipeline](https://jenkins.io/doc/book/pipeline/)
