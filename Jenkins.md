@@ -1,3 +1,7 @@
+## Info
+
+- [Plugins](https://plugins.jenkins.io/)
+- [/r/jenkinsci](https://www.reddit.com/r/jenkinsci)
 ## Guides
 
 - [Getting Started with Jenkins](https://jenkins.io/doc/book/getting-started)
