@@ -1,3 +1,5 @@
-## Swagger 2.0
+## Swagger
 
 _learn this_
+
+* <http://swagger.io/>
