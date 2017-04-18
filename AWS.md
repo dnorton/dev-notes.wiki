@@ -67,8 +67,9 @@ _make this its own page_
 
 ## Serverless Architecture
 
-- http://docs.serverless.com/docs/backstory
++ http://docs.serverless.com/docs/backstory
 + [JAWS](https://github.com/jaws-framework/JAWS)
++ [chalice](https://github.com/awslabs/chalice) ⭐️ 
 
 ## Courses
 
