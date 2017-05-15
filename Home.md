@@ -9,6 +9,7 @@ This wiki contains resources and links for the different tools, languages, and r
 - [[Computer Science]]
 - [[Web Development]]
 - [[DevOps]]
+- [[AWS]]
 
 ### Dev Philosophy
 + http://todogroup.org/ :+1: 
