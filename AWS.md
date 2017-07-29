@@ -8,8 +8,6 @@
 + [All AWS Github Projects](http://amzn.github.io/)
 + :point_right: [github: AWS Open Guide](https://github.com/open-guides/og-aws) :point_left: 
 
-My personal AWS Account sign-in: <https://dnorton.signin.aws.amazon.com/console>  
-SCOR sign-in: <https://scor.signin.aws.amazon.com/console>
 
 ## Reference
 
