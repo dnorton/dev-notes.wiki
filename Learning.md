@@ -1,3 +1,6 @@
+## Computer Science
+- [Papers We Love](https://github.com/papers-we-love/papers-we-love)
+
 ## Technical Career Development
 
 - [Google: Guide for Technical Development](https://www.google.com/about/careers/students/guide-to-technical-development.html)
