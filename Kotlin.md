@@ -11,6 +11,7 @@
 - [Kotlin Koans](http://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt)
 - [Kotlin Examples](https://github.com/JetBrains/kotlin-examples)
 - [From Java to Kotlin](https://github.com/MindorksOpenSource/from-java-to-kotlin)
+- [Kotlin Tips & Tricks](https://jaxenter.com/kotlin-cheat-sheet-tips-tricks-136716.html)
 
 
 ## Libraries
