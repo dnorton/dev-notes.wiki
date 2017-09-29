@@ -9,3 +9,4 @@
 * `Ctl + K, Ctl + O` -- open folder
 * ```Ctl + ` ``` -- toggle terminal
 * `Ctl + Shift + V` -- preview Markdown
+* `Ctl + K, Ctl + S` -- open keyboard shortcuts
