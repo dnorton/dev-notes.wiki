@@ -15,3 +15,7 @@ I don't do much web dev in my current role, but here are few frameworks and tech
 ### GUI in JavaScript
 
 * [Electron by Atom](http://electron.atom.io/)
+
+### Test HTTP Requests
+
+* [Request bin](https://requestb.in/) - saves and displays any HTTP connection headers and data
