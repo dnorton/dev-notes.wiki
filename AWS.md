@@ -14,6 +14,7 @@
 + [List of EC2 Types](https://aws.amazon.com/ec2/instance-types/)
 + [AWS in Plain English](https://www.expeditedssl.com/aws-in-plain-english)
 + [Get Meta-Data for an Instance](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-metadata.html)
++ [AWS Icons for diagrams](https://aws.amazon.com/architecture/icons/)
 
 ```
 curl http://169.254.169.254/latest/meta-data/  
