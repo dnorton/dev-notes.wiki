@@ -1,7 +1,7 @@
 - http://groovy-lang.org/groovy-dev-kit.html
 - [Sql.groovy](http://docs.groovy-lang.org/latest/html/api/groovy/sql/Sql.html)
 
-## Install
+## Install[*](http://sdkman.io/)
 
 ```bash
 curl -s get.sdkman.io | bash
