@@ -10,6 +10,7 @@ _https://en.wikipedia.org/wiki/DevOps_
    - https://github.com/Leo-G/DevopsWiki
 - https://github.com/AcalephStorage/awesome-devops
 - [DevOps @ AWS](http://aws.amazon.com/devops/)
+- [gist: DevOps Best Practices](https://gist.github.com/jpswade/4135841363e72ece8086146bd7bb5d91)
 
 ## Resources
 - [DevOps Library](https://www.devopslibrary.com/)
