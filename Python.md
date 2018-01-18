@@ -22,6 +22,7 @@
 ## Resources/Articles
 
 - [Proper Structure of a Project](http://docs.python-guide.org/en/latest/writing/structure/)
+- [Minimal Python library structure](http://python-packaging.readthedocs.io/en/latest/minimal.html)
 - [Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393/ch01.html)
 - [Python Generators](https://wiki.python.org/moin/Generators)
 
