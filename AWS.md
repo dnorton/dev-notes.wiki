@@ -1,3 +1,5 @@
+_update: 2018/02/20 - most of my current AWS notes are in the Bear app. I'll update this page soon._
+
 # Info
 
 + [home page](http://aws.amazon.com/)
