@@ -9,6 +9,7 @@
 
 - My notes page: [Go Notes](https://docs.google.com/document/d/1gFLn_R9iAnFIEflGglLPT5xtYO6uIoxPgPsi44lOuw0/edit#heading=h.br141ou69xso)
 - [go-lang cheatsheet](https://github.com/a8m/go-lang-cheat-sheet)
+- [Learn golang/go](https://github.com/golang/go/wiki/Learn)
 
 ### Tutorials
 
