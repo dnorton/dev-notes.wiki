@@ -12,3 +12,7 @@
 * `Ctl + K, Ctl + S` -- open keyboard shortcuts
 * `Ctl +K, Ctl + Left/Right Arrow` -- switch groups (also Ctl + 1, Ctl + 2, etc.)
 * `Ctl + Shift + Left` -- merge file group
+
+## Interactive Playground
+
+`Help -> Interactive Playground`
