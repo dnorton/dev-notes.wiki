@@ -16,3 +16,7 @@
 ## Interactive Playground
 
 `Help -> Interactive Playground`
+
+## Bookmarks
+
+* https://github.com/alefragnani/vscode-bookmarks/blob/master/README.md
