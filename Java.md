@@ -26,7 +26,7 @@
 ## Concurrency
 
 - [github: concurrency advanced](https://github.com/eugenp/tutorials/tree/master/core-java-modules/core-java-concurrency-advanced)
-- [Java Concurrency tutorial](http://tutorials.jenkov.com/java-concurrency/index.html](Java Concurrency tutorial)
+- [Java Concurrency tutorial](http://tutorials.jenkov.com/java-concurrency/index.html)
 
 ## Application Server
 
