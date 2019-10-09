@@ -23,6 +23,11 @@
 - [More JUnit 5 info](https://www.infoq.com/articles/JUnit-5-Early-Test-Drive)
 - [System Rules](http://stefanbirkner.github.io/system-rules/)
 
+## Concurrency
+
+- [github: concurrency advanced](https://github.com/eugenp/tutorials/tree/master/core-java-modules/core-java-concurrency-advanced)
+- [http://tutorials.jenkov.com/java-concurrency/index.html](Java Concurrency tutorial)
+
 ## Application Server
 
 - [[JBossEAP]]
@@ -31,6 +36,3 @@
 
 - [My Java Notes](https://docs.google.com/document/d/1P68nAfkay0KGi7elw56HflUxoxhCy96uTXtI0ToiImY/edit?usp=sharing)
 
-## Reading List
-
-- [ ] file:///C:/Users/usunoda/Downloads/guava-concurrent-slides.pdf
