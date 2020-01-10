@@ -13,6 +13,7 @@
 * `Ctl +K, Ctl + Left/Right Arrow` -- switch groups (also Ctl + 1, Ctl + 2, etc.)
 * `Ctl + Shift + Left` -- merge file group
 * `Cmd + Shift + \` -- jump to matching bracket ⭐️ 
+* `Ctl + D` -- super replace
 
 ## Interactive Playground
 
