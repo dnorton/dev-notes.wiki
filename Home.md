@@ -3,6 +3,7 @@ Welcome to my **[dev-notes](https://github.com/dnorton/dev-notes)** wiki! :wave:
 This wiki contains resources and links for the different tools, languages, and reference materials that I use day to day as a software engineer.  Here are the high level sections.
 
 - [[Programming Languages]]
+- [[Data Science]]
 - [[Reference Materials]]
 - [[Learning]]
 - [[Tools and Processes]]
