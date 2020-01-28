@@ -4,3 +4,9 @@
 
 * https://github.com/academic/awesome-datascience
 * https://www.kaggle.com/
+
+## Data Engineering 
+
+(This probably deserves its own page, but we'll start here for now.)
+
+* [Use MLFlow and Sagemaker](https://towardsdatascience.com/deploying-models-to-production-with-mlflow-and-amazon-sagemaker-d21f67909198)
