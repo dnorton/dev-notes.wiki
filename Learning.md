@@ -11,6 +11,10 @@
 + https://github.com/braydie/HowToBeAProgrammer
 + https://learnxinyminutes.com/
 
+### Technologists to follow
+
++ https://github.com/awesometechtok/awesome-devs-on-tiktok
+
 ### Online Course
 
 - [awesome-courses](https://github.com/prakhar1989/awesome-courses/blob/master/README.md) :clap: 
