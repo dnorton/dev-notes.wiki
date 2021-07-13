@@ -5,7 +5,7 @@
 
 
 # Computer Science
-- [Papers We Love](https://github.com/papers-we-love/papers-we-love)
+- [Papers We Love](https://paperswelove.org)
 
 ## Technical Career Development
 
