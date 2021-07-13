@@ -1,4 +1,10 @@
-## Computer Science
+## Awesome Lists
+
+- [sdras/awesome-actions](https://github.com/sdras/awesome-actions)
+- [awesome-courses](https://github.com/prakhar1989/awesome-courses/blob/master/README.md) :clap: 
+
+
+# Computer Science
 - [Papers We Love](https://github.com/papers-we-love/papers-we-love)
 
 ## Technical Career Development
@@ -15,10 +21,11 @@
 
 + https://github.com/awesometechtok/awesome-devs-on-tiktok
 
-### Online Course
+### Online Learning Sites
 
-- [awesome-courses](https://github.com/prakhar1989/awesome-courses/blob/master/README.md) :clap: 
 - [Coursera](http://www.coursera.org)
+- [MIT OpenCourseware](https://ocw.mit.edu/index.htm)
+- [A Cloud Guru](https://acloud.guru)
 
 #### Machine Learning
 
